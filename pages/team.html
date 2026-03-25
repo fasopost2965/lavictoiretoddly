@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <title>Our Teachers Page - Groupe Scolaire La Victoire</title>
+  <meta name="author" content="Groupe Scolaire La Victoire">
+  <meta name="description" content="Site officiel du Groupe Scolaire La Victoire à Tétouan. Crèche, Maternelle, Primaire.">
+  <meta name="keywords" content="école La Victoire, école privée Tétouan, crèche Tétouan, maternelle Tétouan, primaire Tétouan">
+  <meta name="robots" content="INDEX,FOLLOW">
+  <!-- Mobile Specific Metas -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Favicons - Place favicon.ico in the root directory -->
+  <link rel="apple-touch-icon" sizes="57x57" href="../images/favicons/apple-icon-57x57.png">
+  <link rel="apple-touch-icon" sizes="60x60" href="../images/favicons/apple-icon-60x60.png">
+  <link rel="apple-touch-icon" sizes="72x72" href="../images/favicons/apple-icon-72x72.png">
+  <link rel="apple-touch-icon" sizes="76x76" href="../images/favicons/apple-icon-76x76.png">
+  <link rel="apple-touch-icon" sizes="114x114" href="../images/favicons/apple-icon-114x114.png">
+  <link rel="apple-touch-icon" sizes="120x120" href="../images/favicons/apple-icon-120x120.png">
+  <link rel="apple-touch-icon" sizes="144x144" href="../images/favicons/apple-icon-144x144.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="../images/favicons/apple-icon-152x152.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../images/favicons/apple-icon-180x180.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/favicons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="../images/favicons/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../images/favicons/favicon-16x16.png">
+  <link rel="manifest" href="../images/favicons/manifest.json">
+  <meta name="msapplication-TileColor" content="#ffffff">
+  <meta name="msapplication-TileImage" content="../images/favicons/ms-icon-144x144.png">
+  <meta name="theme-color" content="#ffffff">
+  
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+  
+  <!--==============================
+	    All CSS File
+	============================== -->
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="../css/bootstrap.min.css">
+  <!-- Fontawesome Icon -->
+  <link rel="stylesheet" href="../css/fontawesome.min.css">
+  <!-- Magnific Popup -->
+  <link rel="stylesheet" href="../css/magnific-popup.min.css">
+  <!-- Slick Slider -->
+  <link rel="stylesheet" href="../css/swiper-bundle.css">
+  <!-- animate css -->
+  <link rel="stylesheet" href="../css/animate.min.css">
+  <!-- Theme Custom CSS -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/school-theme.css">
+</head>
+
+<body>
+
+<!-- HEADER TOP -->
+<div class="header-top">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+      <p class="mb-0">École Privée d'Excellence — <strong>Crèche · Maternelle · Primaire</strong> à Tétouan</p>
+      <ul class="header-contact-list">
+        <li><i class="fal fa-envelope"></i><a href="mailto:contact@groupelavictoire.com">contact@groupelavictoire.com</a></li>
+        <li><i class="far fa-phone-alt"></i><a href="tel:0638915302">06 38 91 53 02</a></li>
+        <li><i class="fa-regular fa-location-dot"></i>Rue Yassima, Tétouan</li>
+      </ul>
+    </div>
+  </div>
+</div>
+<!-- MAIN HEADER -->
+<header class="main-header">
+  <div class="container">
+    <a href="../index.html#hero" class="header-logo">
+      <img src="../images/logo-lavictoire.jpg" alt="Logo La Victoire">
+    </a>
+    <nav>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="../index.html#hero">Accueil</a></li>
+        <li><a href="../index.html#about">L'École</a></li>
+        <li><a href="../index.html#cycles">Programmes</a></li>
+        <li><a href="../index.html#activities">Vie Scolaire</a></li>
+        <li><a href="../index.html#transport">Transport</a></li>
+        <li><a href="gallery.html">Galerie</a></li>
+        <li><a href="contact.html" class="nav-cta"><i class="fas fa-pen me-1"></i>Inscriptions</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger" id="ham" onclick="toggleMob()"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobMenu">
+    <a href="../index.html#hero" onclick="toggleMob()">Accueil</a>
+    <a href="../index.html#about" onclick="toggleMob()">L'École</a>
+    <a href="../index.html#cycles" onclick="toggleMob()">Programmes</a>
+    <a href="../index.html#activities" onclick="toggleMob()">Vie Scolaire</a>
+    <a href="gallery.html" onclick="toggleMob()">Galerie</a>
+    <a href="contact.html" onclick="toggleMob()">Inscriptions</a>
+  </div>
+</header>
+<div class="breadcrumb-wrapper z-index-common overflow-hidden">
+    <div class="vs-balls vs-balls--screen" data-balls-bottom="-6px" data-balls-color="#ffffff"></div>
+    <div class="breadcrumb-wrapper__bg wow animate__fadeInUp" data-wow-delay="0.15s" data-vs-gsap-parallax-speed="2"
+      data-vs-gsap-parallax-zoom>
+      <img src="../images/bg/breadcrumb-bg-3.jpg" alt="session bg" />
+    </div>
+    <div class="container">
+      <div class="breadcrumb-wrapper__content wow animate__fadeInUp" data-wow-delay="0.45s">
+        <h1 class="breadcrumb-wrapper__title">Our Teachers</h1>
+        <div class="breadcrumb-wrapper__menu--wrap">
+          <ul class="breadcrumb-wrapper__menu">
+            <li class="breadcrumb-wrapper__menu--item"><a href="../index.html">Accueil</a></li>
+            <li class="breadcrumb-wrapper__menu--item">Our Teachers</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Breadcrumb End -->
+  <!-- Teachers Section -->
+  <section class="vs-teacher bg-color6 space space-extra-bottom">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-3 wow animate__fadeInUp" data-wow-delay="0.20s">
+          <div class="vs-team vs-team--style2">
+            <div class="vs-team__img">
+              <a href="team-details.html">
+                <img src="../images/team/team-1-1.jpg" alt="Team">
+              </a>
+            </div>
+            <div class="vs-team__content">
+              <h3 class="vs-team__heading">
+                <a href="team-details.html">john harris</a>
+              </h3>
+              <span class="vs-team__role">principal</span>
+              <a class="vs-team__share--hover" href="#"><i class="fa-solid fa-share-nodes"></i></a>
+            </div>
+            <ul class="vs-team__share--list">
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+              </li>
+              <li>
+                <a href="ht.html#" target="_blank">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-3 wow animate__fadeInUp" data-wow-delay="0.20s">
+          <div class="vs-team vs-team--style2">
+            <div class="vs-team__img">
+              <a href="team-details.html">
+                <img src="../images/team/team-1-2.jpg" alt="Team">
+              </a>
+            </div>
+            <div class="vs-team__content">
+              <h3 class="vs-team__heading">
+                <a href="team-details.html">john harris</a>
+              </h3>
+              <span class="vs-team__role">Teacher</span>
+              <a class="vs-team__share--hover" href="#"><i class="fa-solid fa-share-nodes"></i></a>
+            </div>
+            <ul class="vs-team__share--list">
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+              </li>
+              <li>
+                <a href="ht.html#" target="_blank">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-3 wow animate__fadeInUp" data-wow-delay="0.20s">
+          <div class="vs-team vs-team--style2">
+            <div class="vs-team__img">
+              <a href="team-details.html">
+                <img src="../images/team/team-1-3.jpg" alt="Team">
+              </a>
+            </div>
+            <div class="vs-team__content">
+              <h3 class="vs-team__heading">
+                <a href="team-details.html">frank lee</a>
+              </h3>
+              <span class="vs-team__role">Social</span>
+              <a class="vs-team__share--hover" href="#"><i class="fa-solid fa-share-nodes"></i></a>
+            </div>
+            <ul class="vs-team__share--list">
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+              </li>
+              <li>
+                <a href="ht.html#" target="_blank">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-3 wow animate__fadeInUp" data-wow-delay="0.20s">
+          <div class="vs-team vs-team--style2">
+            <div class="vs-team__img">
+              <a href="team-details.html">
+                <img src="../images/team/team-1-4.jpg" alt="Team">
+              </a>
+            </div>
+            <div class="vs-team__content">
+              <h3 class="vs-team__heading">
+                <a href="team-details.html">emely jon</a>
+              </h3>
+              <span class="vs-team__role">Teacher</span>
+              <a class="vs-team__share--hover" href="#"><i class="fa-solid fa-share-nodes"></i></a>
+            </div>
+            <ul class="vs-team__share--list">
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+              </li>
+              <li>
+                <a href="ht.html#" target="_blank">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-3 wow animate__fadeInUp" data-wow-delay="0.20s">
+          <div class="vs-team vs-team--style2">
+            <div class="vs-team__img">
+              <a href="team-details.html">
+                <img src="../images/team/team-1-5.jpg" alt="Team">
+              </a>
+            </div>
+            <div class="vs-team__content">
+              <h3 class="vs-team__heading">
+                <a href="team-details.html">dedee feiffer</a>
+              </h3>
+              <span class="vs-team__role">teacher</span>
+              <a class="vs-team__share--hover" href="#"><i class="fa-solid fa-share-nodes"></i></a>
+            </div>
+            <ul class="vs-team__share--list">
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+              </li>
+              <li>
+                <a href="ht.html#" target="_blank">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-3 wow animate__fadeInUp" data-wow-delay="0.20s">
+          <div class="vs-team vs-team--style2">
+            <div class="vs-team__img">
+              <a href="team-details.html">
+                <img src="../images/team/team-1-6.jpg" alt="Team">
+              </a>
+            </div>
+            <div class="vs-team__content">
+              <h3 class="vs-team__heading">
+                <a href="team-details.html">alex aster</a>
+              </h3>
+              <span class="vs-team__role">drawing teacher</span>
+              <a class="vs-team__share--hover" href="#"><i class="fa-solid fa-share-nodes"></i></a>
+            </div>
+            <ul class="vs-team__share--list">
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+              </li>
+              <li>
+                <a href="ht.html#" target="_blank">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-3 wow animate__fadeInUp" data-wow-delay="0.20s">
+          <div class="vs-team vs-team--style2">
+            <div class="vs-team__img">
+              <a href="team-details.html">
+                <img src="../images/team/team-1-7.jpg" alt="Team">
+              </a>
+            </div>
+            <div class="vs-team__content">
+              <h3 class="vs-team__heading">
+                <a href="team-details.html">max fosh</a>
+              </h3>
+              <span class="vs-team__role">principal</span>
+              <a class="vs-team__share--hover" href="#"><i class="fa-solid fa-share-nodes"></i></a>
+            </div>
+            <ul class="vs-team__share--list">
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+              </li>
+              <li>
+                <a href="ht.html#" target="_blank">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-3 wow animate__fadeInUp" data-wow-delay="0.20s">
+          <div class="vs-team vs-team--style2">
+            <div class="vs-team__img">
+              <a href="team-details.html">
+                <img src="../images/team/team-1-8.jpg" alt="Team">
+              </a>
+            </div>
+            <div class="vs-team__content">
+              <h3 class="vs-team__heading">
+                <a href="team-details.html">Donj Karris</a>
+              </h3>
+              <span class="vs-team__role">Teacher</span>
+              <a class="vs-team__share--hover" href="#"><i class="fa-solid fa-share-nodes"></i></a>
+            </div>
+            <ul class="vs-team__share--list">
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+              </li>
+              <li>
+                <a href="ht.html#" target="_blank">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-3 wow animate__fadeInUp" data-wow-delay="0.20s">
+          <div class="vs-team vs-team--style2">
+            <div class="vs-team__img">
+              <a href="team-details.html">
+                <img src="../images/team/team-1-9.jpg" alt="Team">
+              </a>
+            </div>
+            <div class="vs-team__content">
+              <h3 class="vs-team__heading">
+                <a href="team-details.html">sam walker</a>
+              </h3>
+              <span class="vs-team__role">Teacher</span>
+              <a class="vs-team__share--hover" href="#"><i class="fa-solid fa-share-nodes"></i></a>
+            </div>
+            <ul class="vs-team__share--list">
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+              </li>
+              <li>
+                <a href="ht.html#" target="_blank">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-3 wow animate__fadeInUp" data-wow-delay="0.20s">
+          <div class="vs-team vs-team--style2">
+            <div class="vs-team__img">
+              <a href="team-details.html">
+                <img src="../images/team/team-1-10.jpg" alt="Team">
+              </a>
+            </div>
+            <div class="vs-team__content">
+              <h3 class="vs-team__heading">
+                <a href="team-details.html">john harris</a>
+              </h3>
+              <span class="vs-team__role">Teacher</span>
+              <a class="vs-team__share--hover" href="#"><i class="fa-solid fa-share-nodes"></i></a>
+            </div>
+            <ul class="vs-team__share--list">
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+              </li>
+              <li>
+                <a href="ht.html#" target="_blank">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-3 wow animate__fadeInUp" data-wow-delay="0.20s">
+          <div class="vs-team vs-team--style2">
+            <div class="vs-team__img">
+              <a href="team-details.html">
+                <img src="../images/team/team-1-11.jpg" alt="Team">
+              </a>
+            </div>
+            <div class="vs-team__content">
+              <h3 class="vs-team__heading">
+                <a href="team-details.html">jensen huang</a>
+              </h3>
+              <span class="vs-team__role">Teacher</span>
+              <a class="vs-team__share--hover" href="#"><i class="fa-solid fa-share-nodes"></i></a>
+            </div>
+            <ul class="vs-team__share--list">
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+              </li>
+              <li>
+                <a href="ht.html#" target="_blank">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-3 wow animate__fadeInUp" data-wow-delay="0.20s">
+          <div class="vs-team vs-team--style2">
+            <div class="vs-team__img">
+              <a href="team-details.html">
+                <img src="../images/team/team-1-12.jpg" alt="Team">
+              </a>
+            </div>
+            <div class="vs-team__content">
+              <h3 class="vs-team__heading">
+                <a href="team-details.html">jenefa jabbar</a>
+              </h3>
+              <span class="vs-team__role">Teacher</span>
+              <a class="vs-team__share--hover" href="#"><i class="fa-solid fa-share-nodes"></i></a>
+            </div>
+            <ul class="vs-team__share--list">
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+              </li>
+              <li>
+                <a href="ht.html#" target="_blank">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#" target="_blank">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="vs-pagination justify-content-center">
+        <a href="#" class="pagi-btn"><i class="fa-solid fa-angles-left"></i></a>
+        <ul>
+          <li><a href="#">1</a></li>
+          <li><a href="#">2</a></li>
+          <li><a href="#">...</a></li>
+          <li><a href="#">5</a></li>
+        </ul>
+        <a href="#" class="pagi-btn pagi-btn--next">
+          <i class="fa-solid fa-angles-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+  <!-- Teachers Section End -->
+  
+<!-- FOOTER -->
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-xl-4 col-lg-4">
+        <div class="footer-logo">
+          <img src="../images/logo-lavictoire.jpg" alt="Logo La Victoire">
+        </div>
+        <p class="footer-about">École privée d'excellence — Crèche, Maternelle et Primaire. Trilinguisme, numérique, bienveillance à Tétouan, Maroc.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/EcoleLaVictoireEnseignementPrive" target="_blank" class="fsoc-btn"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/ecole.la.victoire" target="_blank" class="fsoc-btn"><i class="fab fa-instagram"></i></a>
+          <a href="http://www.groupelavictoire.com" target="_blank" class="fsoc-btn"><i class="fas fa-globe"></i></a>
+        </div>
+      </div>
+      <div class="col-xl-2 col-lg-2 col-sm-6">
+        <div class="footer-widget">
+          <h4>L'École</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html#about">Notre philosophie</a></li>
+            <li><a href="../index.html#securite">Sécurité & Hygiène</a></li>
+            <li><a href="../index.html#restau">Restauration</a></li>
+            <li><a href="gallery.html">Galerie photos</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-xl-2 col-lg-2 col-sm-6">
+        <div class="footer-widget">
+          <h4>Programmes</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html#cycles">Crèche (0–3 ans)</a></li>
+            <li><a href="../index.html#cycles">Maternelle (3–6 ans)</a></li>
+            <li><a href="../index.html#cycles">Primaire (6–12 ans)</a></li>
+            <li><a href="contact.html">Inscriptions</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-xl-4 col-lg-4">
+        <div class="footer-widget">
+          <h4>Nous contacter</h4>
+          <div class="footer-contact-item"><i class="fas fa-location-dot"></i><div><strong>Adresse</strong><span>Rue Yassima, face Pharmacie Bakkali<br>Tétouan 93000, Maroc</span></div></div>
+          <div class="footer-contact-item"><i class="fas fa-phone"></i><div><strong>Téléphone</strong><a href="tel:0638915302">06 38 91 53 02</a></div></div>
+          <div class="footer-contact-item"><i class="fas fa-envelope"></i><div><strong>Email</strong><a href="mailto:contact@groupelavictoire.com">contact@groupelavictoire.com</a></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 École La Victoire · Rue Yassima, Pharmacie Bakkali · Tétouan 93000, Maroc</p>
+      <span>Site réalisé par <a href="https://fasopost.com" target="_blank">Fasopost Digital</a></span>
+    </div>
+  </div>
+</footer>
+<!--==============================
+        All Js File
+    ============================== -->
+  <!-- Jquery -->
+  <script src="../js/vendor/jquery-3.7.1.min.js"></script>
+  <!-- Bootstrap -->
+  <script src="../js/bootstrap.min.js"></script>
+  <!-- WOW.js Animation -->
+  <script src="../js/wow.min.js"></script>
+  <!-- Magnific Popup -->
+  <script src="../js/jquery.magnific-popup.min.js"></script>
+  <!-- GSAP -->
+  <script src="../js/gsap.min.js"></script>
+  <script src="../js/ScrollTrigger.min.js"></script>
+  <script src="../js/gsap-scroll-to-plugin.js"></script>
+  <script src="../js/SplitText.js"></script>
+  <script src="../js/lenis.min.js"></script>
+  <!-- Countdown -->
+  <script src="../js/flipperCount.js"></script>
+  <!-- Swiper Slider -->
+  <script src="../js/swiper-bundle.js"></script>
+  <!-- Main Js File -->
+  <script src="../js/main.js"></script>
+  <script src="../js/school-core.js"></script>
+</body>
+
+
+
+</html>

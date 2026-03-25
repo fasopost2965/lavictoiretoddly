@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <title>Checkout - Groupe Scolaire La Victoire</title>
+  <meta name="author" content="Groupe Scolaire La Victoire">
+  <meta name="description" content="Site officiel du Groupe Scolaire La Victoire à Tétouan. Crèche, Maternelle, Primaire.">
+  <meta name="keywords" content="école La Victoire, école privée Tétouan, crèche Tétouan, maternelle Tétouan, primaire Tétouan">
+  <meta name="robots" content="INDEX,FOLLOW">
+  <!-- Mobile Specific Metas -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Favicons - Place favicon.ico in the root directory -->
+  <link rel="apple-touch-icon" sizes="57x57" href="../images/favicons/apple-icon-57x57.png">
+  <link rel="apple-touch-icon" sizes="60x60" href="../images/favicons/apple-icon-60x60.png">
+  <link rel="apple-touch-icon" sizes="72x72" href="../images/favicons/apple-icon-72x72.png">
+  <link rel="apple-touch-icon" sizes="76x76" href="../images/favicons/apple-icon-76x76.png">
+  <link rel="apple-touch-icon" sizes="114x114" href="../images/favicons/apple-icon-114x114.png">
+  <link rel="apple-touch-icon" sizes="120x120" href="../images/favicons/apple-icon-120x120.png">
+  <link rel="apple-touch-icon" sizes="144x144" href="../images/favicons/apple-icon-144x144.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="../images/favicons/apple-icon-152x152.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../images/favicons/apple-icon-180x180.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/favicons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="../images/favicons/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../images/favicons/favicon-16x16.png">
+  <link rel="manifest" href="../images/favicons/manifest.json">
+  <meta name="msapplication-TileColor" content="#ffffff">
+  <meta name="msapplication-TileImage" content="../images/favicons/ms-icon-144x144.png">
+  <meta name="theme-color" content="#ffffff">
+  
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+  
+  <!--==============================
+	    All CSS File
+	============================== -->
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="../css/bootstrap.min.css">
+  <!-- Fontawesome Icon -->
+  <link rel="stylesheet" href="../css/fontawesome.min.css">
+  <!-- Magnific Popup -->
+  <link rel="stylesheet" href="../css/magnific-popup.min.css">
+  <!-- Slick Slider -->
+  <link rel="stylesheet" href="../css/swiper-bundle.css">
+  <!-- animate css -->
+  <link rel="stylesheet" href="../css/animate.min.css">
+  <!-- Theme Custom CSS -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/school-theme.css">
+</head>
+
+<body>
+
+<!-- HEADER TOP -->
+<div class="header-top">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+      <p class="mb-0">École Privée d'Excellence — <strong>Crèche · Maternelle · Primaire</strong> à Tétouan</p>
+      <ul class="header-contact-list">
+        <li><i class="fal fa-envelope"></i><a href="mailto:contact@groupelavictoire.com">contact@groupelavictoire.com</a></li>
+        <li><i class="far fa-phone-alt"></i><a href="tel:0638915302">06 38 91 53 02</a></li>
+        <li><i class="fa-regular fa-location-dot"></i>Rue Yassima, Tétouan</li>
+      </ul>
+    </div>
+  </div>
+</div>
+<!-- MAIN HEADER -->
+<header class="main-header">
+  <div class="container">
+    <a href="../index.html#hero" class="header-logo">
+      <img src="../images/logo-lavictoire.jpg" alt="Logo La Victoire">
+    </a>
+    <nav>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="../index.html#hero">Accueil</a></li>
+        <li><a href="../index.html#about">L'École</a></li>
+        <li><a href="../index.html#cycles">Programmes</a></li>
+        <li><a href="../index.html#activities">Vie Scolaire</a></li>
+        <li><a href="../index.html#transport">Transport</a></li>
+        <li><a href="gallery.html">Galerie</a></li>
+        <li><a href="contact.html" class="nav-cta"><i class="fas fa-pen me-1"></i>Inscriptions</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger" id="ham" onclick="toggleMob()"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobMenu">
+    <a href="../index.html#hero" onclick="toggleMob()">Accueil</a>
+    <a href="../index.html#about" onclick="toggleMob()">L'École</a>
+    <a href="../index.html#cycles" onclick="toggleMob()">Programmes</a>
+    <a href="../index.html#activities" onclick="toggleMob()">Vie Scolaire</a>
+    <a href="gallery.html" onclick="toggleMob()">Galerie</a>
+    <a href="contact.html" onclick="toggleMob()">Inscriptions</a>
+  </div>
+</header>
+<div class="breadcrumb-wrapper z-index-common overflow-hidden">
+    <div class="vs-balls vs-balls--screen" data-balls-bottom="-6px" data-balls-color="#ffffff"></div>
+    <div class="breadcrumb-wrapper__bg wow animate__fadeInUp" data-wow-delay="0.15s" data-vs-gsap-parallax-speed="2"
+      data-vs-gsap-parallax-zoom>
+      <img src="../images/bg/breadcrumb-bg-3.jpg" alt="session bg">
+    </div>
+    <div class="container">
+      <div class="breadcrumb-wrapper__content wow animate__fadeInUp" data-wow-delay="0.45s">
+        <h1 class="breadcrumb-wrapper__title">Checkout</h1>
+        <div class="breadcrumb-wrapper__menu--wrap">
+          <ul class="breadcrumb-wrapper__menu">
+            <li class="breadcrumb-wrapper__menu--item"><a href="../index.html">Accueil</a></li>
+            <li class="breadcrumb-wrapper__menu--item">Checkout</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Breadcrumb End -->
+  <!-- Class -->
+  <section class="vs-cart--page space space-extra-bottom z-index-common overflow-hidden">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="woocommerce-form-login-toggle">
+            <div class="woocommerce-info">Returning customer? <a href="#" class="showlogin">Click here to
+                login</a>
+            </div>
+          </div>
+          <form action="#" class="woocommerce-form-login mb-30">
+            <div class="form-group"><input type="text" class="form-control" placeholder="Username or email">
+            </div>
+            <div class="form-group"><input type="text" class="form-control" placeholder="Password"></div>
+            <div class="form-group">
+              <div class="custom-checkbox pt-2 pb-2">
+                <input id="checkbox1" name="checkbox1" type="checkbox" value="yes">
+                <label for="checkbox1">Remember Me</label>
+              </div>
+            </div>
+            <div class="d-flex align-items-center gap-2 flex-wrap">
+              <button type="submit" class="vs-btn">Login</button>
+              <p class="fs-xs mt-2 mb-0">
+                <a class="woocommerce-form-login__lost-password" href="#">Lost your password?</a>
+              </p>
+            </div>
+          </form>
+        </div>
+        <div class="col-lg-6">
+          <div class="woocommerce-form-coupon-toggle">
+            <div class="woocommerce-info">Have a coupon? <a href="#" class="showcoupon">Click here to enter your
+                code</a></div>
+          </div>
+          <form action="#" class="woocommerce-form-coupon">
+            <div class="form-group"><input type="text" class="form-control" placeholder="Write your coupon code">
+            </div>
+            <div class="form-group"><button type="submit" class="vs-btn">Apply coupon</button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <form action="#" class="woocommerce-checkout mt-30">
+        <div class="row gx-30">
+          <div class="col-lg-6">
+            <h3>Billing Details</h3>
+            <div class="row">
+              <div class="col-12 form-group"><select class="form-select">
+                  <option>United Kingdom (UK)</option>
+                  <option>United State (US)</option>
+                  <option>Equatorial Guinea (GQ)</option>
+                  <option>Australia (AU)</option>
+                  <option>Germany (DE)</option>
+                </select></div>
+              <div class="col-md-6 form-group"><input type="text" class="form-control" placeholder="First Name"></div>
+              <div class="col-md-6 form-group"><input type="text" class="form-control" placeholder="Last Name"></div>
+              <div class="col-12 form-group"><input type="text" class="form-control" placeholder="Your Company Name">
+              </div>
+              <div class="col-12 form-group"><input type="text" class="form-control" placeholder="Street Address">
+                <input type="text" class="form-control" placeholder="Apartment, suite, unit etc. (optional)">
+              </div>
+              <div class="col-12 form-group"><input type="text" class="form-control" placeholder="Town / City"></div>
+              <div class="col-md-6 form-group"><input type="text" class="form-control" placeholder="Country">
+              </div>
+              <div class="col-md-6 form-group"><input type="text" class="form-control" placeholder="Postcode / Zip">
+              </div>
+              <div class="col-12 form-group"><input type="text" class="form-control" placeholder="Email Address"> <input
+                  type="text" class="form-control" placeholder="Phone number"></div>
+              <div class="col-12 form-group">
+                <div class="custom-checkbox pt-2 pb-2">
+                  <input id="account" name="account" type="checkbox" value="yes">
+                  <label for="account">Create An Account?</label>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div id="ship-to-different-address">
+              <input id="ship-to-different-address-checkbox" type="checkbox" name="ship_to_different_address" value="1"
+                checked="checked">
+              <label for="ship-to-different-address-checkbox">
+                Ship to a different address?
+              </label>
+            </div>
+            <div class="shipping_address">
+              <div class="row">
+                <div class="col-12 form-group"><select class="form-select">
+                    <option>United Kingdom (UK)</option>
+                    <option>United State (US)</option>
+                    <option>Equatorial Guinea (GQ)</option>
+                    <option>Australia (AU)</option>
+                    <option>Germany (DE)</option>
+                  </select></div>
+                <div class="col-md-6 form-group"><input type="text" class="form-control" placeholder="First Name"></div>
+                <div class="col-md-6 form-group"><input type="text" class="form-control" placeholder="Last Name"></div>
+                <div class="col-12 form-group"><input type="text" class="form-control" placeholder="Your Company Name">
+                </div>
+                <div class="col-12 form-group"><input type="text" class="form-control" placeholder="Street Address">
+                  <input type="text" class="form-control" placeholder="Apartment, suite, unit etc. (optional)">
+                </div>
+                <div class="col-12 form-group"><input type="text" class="form-control" placeholder="Town / City"></div>
+                <div class="col-md-6 form-group"><input type="text" class="form-control" placeholder="Country"></div>
+                <div class="col-md-6 form-group"><input type="text" class="form-control" placeholder="Postcode / Zip">
+                </div>
+                <div class="col-12 form-group"><input type="text" class="form-control" placeholder="Email Address">
+                  <input type="text" class="form-control" placeholder="Phone number">
+                </div>
+              </div>
+            </div>
+            <div class="col-12 form-group"><textarea cols="20" rows="5" class="form-control"
+                placeholder="Notes about your order, e.g. special notes for delivery."></textarea></div>
+          </div>
+        </div>
+      </form>
+      <h4 class="mt-4 pt-lg-2">Your Order</h4>
+      <form action="#" class="woocommerce-cart-form">
+        <table class="cart_table mb-20">
+          <thead>
+            <tr>
+              <th class="cart-col-image">Image</th>
+              <th class="cart-col-productname">Product Name</th>
+              <th class="cart-col-price">Price</th>
+              <th class="cart-col-quantity">Quantity</th>
+              <th class="cart-col-total">Total</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="cart_item">
+              <td data-title="Product">
+                <a class="cart-productimage" href="shop.html">
+                  <img width="91" height="91" src="../images/shop/shop-sidebar-1-1.png" alt="Image">
+                </a>
+              </td>
+              <td data-title="Name">
+                <a class="cart-productname" href="shop.html">BMW Car Lexus GS
+                  Steering...</a>
+              </td>
+              <td data-title="Price"><span class="amount"><bdi><span>$</span>200</bdi></span></td>
+              <td data-title="Quantity"><strong class="product-quantity">01</strong></td>
+              <td data-title="Total"><span class="amount"><bdi><span>$</span>200</bdi></span></td>
+            </tr>
+          </tbody>
+          <tfoot class="checkout-ordertable">
+            <tr class="cart-subtotal">
+              <th>Subtotal</th>
+              <td data-title="Subtotal" colspan="4"><span class="woocommerce-Price-amount amount"><bdi><span
+                      class="woocommerce-Price-currencySymbol">$</span>200</bdi></span></td>
+            </tr>
+            <tr class="woocommerce-shipping-totals shipping">
+              <th>Shipping</th>
+              <td data-title="Shipping" colspan="4">Enter your address to view shipping options.</td>
+            </tr>
+            <tr class="order-total">
+              <th>Total</th>
+              <td data-title="Total" colspan="4"><strong><span class="woocommerce-Price-amount amount"><bdi><span
+                        class="woocommerce-Price-currencySymbol">$</span>200</bdi></span></strong>
+              </td>
+            </tr>
+          </tfoot>
+        </table>
+      </form>
+      <div class="mt-lg-3 mb-30">
+        <div class="woocommerce-checkout-payment">
+          <ul class="wc_payment_methods payment_methods methods">
+            <li class="wc_payment_method payment_method_bacs"><input id="payment_method_bacs" type="radio"
+                class="input-radio" name="payment_method" value="bacs" checked="checked"> <label
+                for="payment_method_bacs">Direct bank transfer</label>
+              <div class="payment_box payment_method_bacs">
+                <p>Make your payment directly into our bank account. Please use your Order ID as the
+                  payment reference. Your order will not be shipped until the funds have cleared in
+                  our account.</p>
+              </div>
+            </li>
+            <li class="wc_payment_method payment_method_cheque"><input id="payment_method_cheque" type="radio"
+                class="input-radio" name="payment_method" value="cheque"> <label for="payment_method_cheque">Cheque
+                Payment</label>
+              <div class="payment_box payment_method_cheque">
+                <p>Please send a check to Store Name, Store Street, Store Town, Store State / County,
+                  Store Postcode.</p>
+              </div>
+            </li>
+            <li class="wc_payment_method payment_method_cod"><input id="payment_method_cod" type="radio"
+                class="input-radio" name="payment_method"> <label for="payment_method_cod">Credit Cart
+                <img src="../images/shop/credit-payment.png" alt="image"></label>
+              <div class="payment_box payment_method_cod">
+                <p>Pay with cash upon delivery.</p>
+              </div>
+            </li>
+            <li class="wc_payment_method payment_method_paypal"><input id="payment_method_paypal" type="radio"
+                class="input-radio" name="payment_method" value="paypal"> <label
+                for="payment_method_paypal">Paypal</label>
+              <div class="payment_box payment_method_paypal">
+                <p>Pay via PayPal; you can pay with your credit card if you don’t have a PayPal account.
+                </p>
+              </div>
+            </li>
+          </ul>
+          <div class="form-row place-order"><button type="submit" class="vs-btn">Place order</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Class end -->
+  
+<!-- FOOTER -->
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-xl-4 col-lg-4">
+        <div class="footer-logo">
+          <img src="../images/logo-lavictoire.jpg" alt="Logo La Victoire">
+        </div>
+        <p class="footer-about">École privée d'excellence — Crèche, Maternelle et Primaire. Trilinguisme, numérique, bienveillance à Tétouan, Maroc.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/EcoleLaVictoireEnseignementPrive" target="_blank" class="fsoc-btn"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/ecole.la.victoire" target="_blank" class="fsoc-btn"><i class="fab fa-instagram"></i></a>
+          <a href="http://www.groupelavictoire.com" target="_blank" class="fsoc-btn"><i class="fas fa-globe"></i></a>
+        </div>
+      </div>
+      <div class="col-xl-2 col-lg-2 col-sm-6">
+        <div class="footer-widget">
+          <h4>L'École</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html#about">Notre philosophie</a></li>
+            <li><a href="../index.html#securite">Sécurité & Hygiène</a></li>
+            <li><a href="../index.html#restau">Restauration</a></li>
+            <li><a href="gallery.html">Galerie photos</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-xl-2 col-lg-2 col-sm-6">
+        <div class="footer-widget">
+          <h4>Programmes</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html#cycles">Crèche (0–3 ans)</a></li>
+            <li><a href="../index.html#cycles">Maternelle (3–6 ans)</a></li>
+            <li><a href="../index.html#cycles">Primaire (6–12 ans)</a></li>
+            <li><a href="contact.html">Inscriptions</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-xl-4 col-lg-4">
+        <div class="footer-widget">
+          <h4>Nous contacter</h4>
+          <div class="footer-contact-item"><i class="fas fa-location-dot"></i><div><strong>Adresse</strong><span>Rue Yassima, face Pharmacie Bakkali<br>Tétouan 93000, Maroc</span></div></div>
+          <div class="footer-contact-item"><i class="fas fa-phone"></i><div><strong>Téléphone</strong><a href="tel:0638915302">06 38 91 53 02</a></div></div>
+          <div class="footer-contact-item"><i class="fas fa-envelope"></i><div><strong>Email</strong><a href="mailto:contact@groupelavictoire.com">contact@groupelavictoire.com</a></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 École La Victoire · Rue Yassima, Pharmacie Bakkali · Tétouan 93000, Maroc</p>
+      <span>Site réalisé par <a href="https://fasopost.com" target="_blank">Fasopost Digital</a></span>
+    </div>
+  </div>
+</footer>
+<!--==============================
+        All Js File
+    ============================== -->
+  <!-- Jquery -->
+  <script src="../js/vendor/jquery-3.7.1.min.js"></script>
+  <!-- Bootstrap -->
+  <script src="../js/bootstrap.min.js"></script>
+  <!-- WOW.js Animation -->
+  <script src="../js/wow.min.js"></script>
+  <!-- Magnific Popup -->
+  <script src="../js/jquery.magnific-popup.min.js"></script>
+  <!-- GSAP -->
+  <script src="../js/gsap.min.js"></script>
+  <script src="../js/ScrollTrigger.min.js"></script>
+  <script src="../js/gsap-scroll-to-plugin.js"></script>
+  <script src="../js/SplitText.js"></script>
+  <script src="../js/lenis.min.js"></script>
+  <!-- Countdown -->
+  <script src="../js/flipperCount.js"></script>
+  <!-- Swiper Slider -->
+  <script src="../js/swiper-bundle.js"></script>
+  <!-- Main Js File -->
+  <script src="../js/main.js"></script>
+  <script src="../js/school-core.js"></script>
+</body>
+
+
+
+</html>

@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <title>Single Teacher - Groupe Scolaire La Victoire</title>
+  <meta name="author" content="Groupe Scolaire La Victoire">
+  <meta name="description" content="Site officiel du Groupe Scolaire La Victoire à Tétouan. Crèche, Maternelle, Primaire.">
+  <meta name="keywords" content="école La Victoire, école privée Tétouan, crèche Tétouan, maternelle Tétouan, primaire Tétouan">
+  <meta name="robots" content="INDEX,FOLLOW">
+  <!-- Mobile Specific Metas -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Favicons - Place favicon.ico in the root directory -->
+  <link rel="apple-touch-icon" sizes="57x57" href="../images/favicons/apple-icon-57x57.png">
+  <link rel="apple-touch-icon" sizes="60x60" href="../images/favicons/apple-icon-60x60.png">
+  <link rel="apple-touch-icon" sizes="72x72" href="../images/favicons/apple-icon-72x72.png">
+  <link rel="apple-touch-icon" sizes="76x76" href="../images/favicons/apple-icon-76x76.png">
+  <link rel="apple-touch-icon" sizes="114x114" href="../images/favicons/apple-icon-114x114.png">
+  <link rel="apple-touch-icon" sizes="120x120" href="../images/favicons/apple-icon-120x120.png">
+  <link rel="apple-touch-icon" sizes="144x144" href="../images/favicons/apple-icon-144x144.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="../images/favicons/apple-icon-152x152.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../images/favicons/apple-icon-180x180.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/favicons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="../images/favicons/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../images/favicons/favicon-16x16.png">
+  <link rel="manifest" href="../images/favicons/manifest.json">
+  <meta name="msapplication-TileColor" content="#ffffff">
+  <meta name="msapplication-TileImage" content="../images/favicons/ms-icon-144x144.png">
+  <meta name="theme-color" content="#ffffff">
+  
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+  
+  <!--==============================
+	    All CSS File
+	============================== -->
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="../css/bootstrap.min.css">
+  <!-- Fontawesome Icon -->
+  <link rel="stylesheet" href="../css/fontawesome.min.css">
+  <!-- Magnific Popup -->
+  <link rel="stylesheet" href="../css/magnific-popup.min.css">
+  <!-- Slick Slider -->
+  <link rel="stylesheet" href="../css/swiper-bundle.css">
+  <!-- animate css -->
+  <link rel="stylesheet" href="../css/animate.min.css">
+  <!-- Theme Custom CSS -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/school-theme.css">
+</head>
+
+<body>
+
+<!-- HEADER TOP -->
+<div class="header-top">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+      <p class="mb-0">École Privée d'Excellence — <strong>Crèche · Maternelle · Primaire</strong> à Tétouan</p>
+      <ul class="header-contact-list">
+        <li><i class="fal fa-envelope"></i><a href="mailto:contact@groupelavictoire.com">contact@groupelavictoire.com</a></li>
+        <li><i class="far fa-phone-alt"></i><a href="tel:0638915302">06 38 91 53 02</a></li>
+        <li><i class="fa-regular fa-location-dot"></i>Rue Yassima, Tétouan</li>
+      </ul>
+    </div>
+  </div>
+</div>
+<!-- MAIN HEADER -->
+<header class="main-header">
+  <div class="container">
+    <a href="../index.html#hero" class="header-logo">
+      <img src="../images/logo-lavictoire.jpg" alt="Logo La Victoire">
+    </a>
+    <nav>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="../index.html#hero">Accueil</a></li>
+        <li><a href="../index.html#about">L'École</a></li>
+        <li><a href="../index.html#cycles">Programmes</a></li>
+        <li><a href="../index.html#activities">Vie Scolaire</a></li>
+        <li><a href="../index.html#transport">Transport</a></li>
+        <li><a href="gallery.html">Galerie</a></li>
+        <li><a href="contact.html" class="nav-cta"><i class="fas fa-pen me-1"></i>Inscriptions</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger" id="ham" onclick="toggleMob()"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobMenu">
+    <a href="../index.html#hero" onclick="toggleMob()">Accueil</a>
+    <a href="../index.html#about" onclick="toggleMob()">L'École</a>
+    <a href="../index.html#cycles" onclick="toggleMob()">Programmes</a>
+    <a href="../index.html#activities" onclick="toggleMob()">Vie Scolaire</a>
+    <a href="gallery.html" onclick="toggleMob()">Galerie</a>
+    <a href="contact.html" onclick="toggleMob()">Inscriptions</a>
+  </div>
+</header>
+<div class="breadcrumb-wrapper z-index-common overflow-hidden">
+    <div class="vs-balls vs-balls--screen" data-balls-bottom="-6px" data-balls-color="#ffffff"></div>
+    <div class="breadcrumb-wrapper__bg wow animate__fadeInUp" data-wow-delay="0.15s" data-vs-gsap-parallax-speed="2"
+      data-vs-gsap-parallax-zoom>
+      <img src="../images/bg/breadcrumb-bg-3.jpg" alt="session bg" />
+    </div>
+    <div class="container">
+      <div class="breadcrumb-wrapper__content wow animate__fadeInUp" data-wow-delay="0.45s">
+        <h1 class="breadcrumb-wrapper__title">Teacher Details</h1>
+        <div class="breadcrumb-wrapper__menu--wrap">
+          <ul class="breadcrumb-wrapper__menu">
+            <li class="breadcrumb-wrapper__menu--item"><a href="../index.html">Accueil</a></li>
+            <li class="breadcrumb-wrapper__menu--item">Teacher Details</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Breadcrumb End -->
+  <!-- Blog -->
+  <section class="vs-section space space-extra-bottom bg-color6">
+    <div class="container">
+      <div class="row justify-content-center gx-40">
+        <div class="col-lg-8">
+          <div class="vs-blog vs-blog--single vs-class--details mb-30">
+            <div class="vs-blog__img--figure">
+              <a class="vs-blog__img--link" href="blog-details.html">
+                <img src="../images/class/class-details-big-image-1.jpg" alt="vs blog" class="vs-blog__img" />
+              </a>
+            </div>
+            <div class="vs-blog__content">
+              <h3 class="vs-blog__heading mb-10">Personal Information</h3>
+              <p>
+                Pre-school has open door also offer free trialsesis that child Creative ig Learning Oppoir
+                tunity For Kids Hised sedaugue felis Phasellus gravida lacus quis eros. aenean sapien tornt
+                sed diam className efficitur mus morbi eros dictum quam augue ac laor eet liglero comiodo
+                consequat justo duis turpis lorem elit dui consectetur.
+              </p>
+              <p>
+                Kids Hised sedaugue felis Phasellus gravida lacus quis eros. aenean sapien tornt sed diam
+                className efficitur mus morbi eros dictum quam augue ac laor eet liglero comiodo consequat
+                justo duis turpis lorem elit dui consectetur.
+              </p>
+              <ul class="vs-list style2 pt-15 mb-35 column-count-2">
+                <li>Pre-schoolopen door</li>
+                <li>Kids Hised sedaugue felis Phasellus gravida</li>
+                <li>Enrol your child in a Session</li>
+                <li>Giving your child the best start</li>
+              </ul>
+              <h3 class="h5">Professional Skills</h3>
+              <p>bright event so that children study with pleasure. We are conantly expanding that child range
+                servics offer taking care</p>
+              <div class="progress-box">
+                <div class="progress-box__header">
+                  <h3 class="progress-box__title">ground handling </h3>
+                  <span class="progress-box__number">75%</span>
+                </div>
+                <div class="progress-box__progress">
+                  <div class="progress-box__bar bg-color1" role="progressbar" data-width="75" aria-valuenow="75"
+                    aria-valuemin="0" aria-valuemax="100" style="width: 75%;"></div>
+                </div>
+              </div>
+              <div class="progress-box">
+                <div class="progress-box__header">
+                  <h3 class="progress-box__title">Child Safety</h3>
+                  <span class="progress-box__number">55%</span>
+                </div>
+                <div class="progress-box__progress">
+                  <div class="progress-box__bar" role="progressbar" data-width="55" aria-valuenow="55" aria-valuemin="0"
+                    aria-valuemax="100" style="width: 55%;"></div>
+                </div>
+              </div>
+              <div class="progress-box">
+                <div class="progress-box__header">
+                  <h3 class="progress-box__title">Day Sessions</h3>
+                  <span class="progress-box__number">65%</span>
+                </div>
+                <div class="progress-box__progress">
+                  <div class="progress-box__bar" role="progressbar" data-width="65" aria-valuenow="65" aria-valuemin="0"
+                    aria-valuemax="100" style="width: 65%;"></div>
+                </div>
+              </div>
+              <h3 class="h5">Awards & Honors</h3>
+              <p>bright event so that children study with pleasure. We are conantly expanding that child range
+                servics offer taking care</p>
+              <div class="teacher-awards">
+                <div class="teacher-awards__logo">
+                  <img src="../images/team/awards-logo-1.png" alt="logo">
+                </div>
+                <div class="teacher-awards__content">
+                  <span class="teacher-awards__year">2023 - 2025</span>
+                  <h5 class="teacher-awards__heading">Learning & Fun</h5>
+                  <p class="teacher-awards__text">bright event so that children study with pleasure We
+                    conantly expanding</p>
+                </div>
+              </div>
+              <div class="teacher-awards">
+                <div class="teacher-awards__logo">
+                  <img src="../images/team/awards-logo-2.png" alt="logo">
+                </div>
+                <div class="teacher-awards__content">
+                  <span class="teacher-awards__year">2020 - 2022</span>
+                  <h5 class="teacher-awards__heading">Children Safety</h5>
+                  <p class="teacher-awards__text">bright event so that children study with pleasure We
+                    conantly expanding</p>
+                </div>
+              </div>
+              <p>Pre-school has open door also offer free trialsesis that child Creative ig Learning Oppoir
+                tunity For Kids Hised sedaugue felis Phasellus gravida lacus quis eros. aenean sapien tornt
+                sed diam className efficitur mus morbi eros dictum quam augue ac laor eet liglero comiodo
+                consequat justo duis turpis lorem elit dui consectetur.</p>
+              <hr class="mb-25 mt-20">
+              <div class="vs-blog__footer mt-0 pt-0">
+                <div class="vs-blog__footer--cloud">
+                  <span class="vs-blog__footer--title"><i class="fa-solid fa-tags"></i>Tags :</span>
+                  <div class="vs-blog__footer--list">
+                    <a class="vs-blog__footer--links" href="blog-details.html">kids</a>
+                    <a class="vs-blog__footer--links" href="blog-details.html">academy</a>
+                    <a class="vs-blog__footer--links" href="blog-details.html">business</a>
+                    <a class="vs-blog__footer--links" href="blog-details.html">class</a>
+                  </div>
+                </div>
+                <div class="vs-blog__footer--share">
+                  <span class="vs-blog__footer--title">share :
+                    <i class="fa-solid fa-share-nodes"></i>
+                  </span>
+                  <ul class="vs-blog__footer--share__list">
+                    <li>
+                      <a href="#" target="_blank">
+                        <i class="fa-brands fa-facebook-f"></i>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#" target="_blank">
+                        <i class="fa-brands fa-x-twitter"></i>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="ht.html#" target="_blank">
+                        <i class="fa-brands fa-instagram"></i>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#" target="_blank">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-30">
+          <div class="sidebar-area vs-class--sidebar ps-0">
+            <div class="widget bg-white p-0">
+              <div class="author-sidebar text-center">
+                <img class="author-sidebar__author-image w-100" src="../images/widget/widget-author-1-1.jpg"
+                  alt="author">
+                <div class="author-sidebar__content">
+                  <h3 class="author-sidebar__title">john harris</h3>
+                  <div class="author-sidebar__schedule">
+                    <ul class="author-sidebar__schedule--list">
+                      <li>Monday to Friday:
+                        <span class="author-sidebar__timing">8.30am - 02.00pm</span>
+                      </li>
+                      <li>Saturday, Sunday:
+                        <span class="author-sidebar__close">Close</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="icon-call">
+                    <span class="icon-call__icon"><i class="fa-solid fa-phone-rotary"></i></span>
+                    <div class="icon-call__content">
+                      <a href="tel:+1 344 688 955" class="icon-call__number">+1 344 688 955</a>
+                    </div>
+                  </div>
+                  <div class="icon-call">
+                    <span class="icon-call__icon">
+                      <i class="fa-solid fa-envelopes"></i>
+                    </span>
+                    <div class="icon-call__content">
+                      <a href="mailto:info@exemple.com" class="icon-call__number">info@exemple.com</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <form class="vs-side-form widget bg-white">
+              <h2 class="wp-block-heading">
+                Admission
+              </h2>
+              <div class="vs-side-form__group">
+                <span class="vs-side-form__icon-wrapper"><i class="fas fa-child"></i></span>
+                <input type="text" class="vs-side-form__input" placeholder="Child Name" name="child-name">
+              </div>
+              <div class="vs-side-form__group">
+                <span class="vs-side-form__icon-wrapper"><i class="fas fa-user"></i></span>
+                <input type="text" class="vs-side-form__input" placeholder="Parent's Name" name="parent-name">
+              </div>
+              <div class="vs-side-form__group--inline">
+                <div class="vs-side-form__group">
+                  <span class="vs-side-form__icon-wrapper"><i class="fas fa-calendar-alt"></i></span>
+                  <input type="text" class="vs-side-form__input vs-side-form__input--half" placeholder="Yearly"
+                    name="yearly">
+                </div>
+                <div class="vs-side-form__group">
+                  <span class="vs-side-form__icon-wrapper"><i class="fas fa-venus"></i></span>
+                  <input type="text" class="vs-side-form__input vs-side-form__input--half" placeholder="Female"
+                    name="gender">
+                </div>
+              </div>
+              <div class="vs-side-form__group">
+                <span class="vs-side-form__icon-wrapper"><i class="fas fa-home"></i></span>
+                <input type="text" class="vs-side-form__input" placeholder="Home Address" name="home-address">
+              </div>
+              <div class="vs-side-form__group">
+                <span class="vs-side-form__icon-wrapper"><i class="fas fa-phone"></i></span>
+                <input type="tel" class="vs-side-form__input" placeholder="Phone No" name="phone">
+              </div>
+              <div class="vs-side-form__group">
+                <span class="vs-side-form__icon-wrapper"><i class="fas fa-envelope"></i></span>
+                <input type="email" class="vs-side-form__input" placeholder="Your Email" name="email">
+              </div>
+              <div class="vs-side-form__group vs-side-form__group--checkbox">
+                <label class="vs-side-form__checkbox-label">
+                  <input type="checkbox" class="vs-side-form__checkbox" name="weekly-progress">
+                  <span class="vs-side-form__custom-box"></span>
+                  Child Weekly Progress
+                </label>
+              </div>
+              <div class="vs-side-form__group--btn">
+                <button type="submit" class="vs-side-form__submit">Apply Now</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Blog End -->
+  
+<!-- FOOTER -->
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-xl-4 col-lg-4">
+        <div class="footer-logo">
+          <img src="../images/logo-lavictoire.jpg" alt="Logo La Victoire">
+        </div>
+        <p class="footer-about">École privée d'excellence — Crèche, Maternelle et Primaire. Trilinguisme, numérique, bienveillance à Tétouan, Maroc.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/EcoleLaVictoireEnseignementPrive" target="_blank" class="fsoc-btn"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/ecole.la.victoire" target="_blank" class="fsoc-btn"><i class="fab fa-instagram"></i></a>
+          <a href="http://www.groupelavictoire.com" target="_blank" class="fsoc-btn"><i class="fas fa-globe"></i></a>
+        </div>
+      </div>
+      <div class="col-xl-2 col-lg-2 col-sm-6">
+        <div class="footer-widget">
+          <h4>L'École</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html#about">Notre philosophie</a></li>
+            <li><a href="../index.html#securite">Sécurité & Hygiène</a></li>
+            <li><a href="../index.html#restau">Restauration</a></li>
+            <li><a href="gallery.html">Galerie photos</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-xl-2 col-lg-2 col-sm-6">
+        <div class="footer-widget">
+          <h4>Programmes</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html#cycles">Crèche (0–3 ans)</a></li>
+            <li><a href="../index.html#cycles">Maternelle (3–6 ans)</a></li>
+            <li><a href="../index.html#cycles">Primaire (6–12 ans)</a></li>
+            <li><a href="contact.html">Inscriptions</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-xl-4 col-lg-4">
+        <div class="footer-widget">
+          <h4>Nous contacter</h4>
+          <div class="footer-contact-item"><i class="fas fa-location-dot"></i><div><strong>Adresse</strong><span>Rue Yassima, face Pharmacie Bakkali<br>Tétouan 93000, Maroc</span></div></div>
+          <div class="footer-contact-item"><i class="fas fa-phone"></i><div><strong>Téléphone</strong><a href="tel:0638915302">06 38 91 53 02</a></div></div>
+          <div class="footer-contact-item"><i class="fas fa-envelope"></i><div><strong>Email</strong><a href="mailto:contact@groupelavictoire.com">contact@groupelavictoire.com</a></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 École La Victoire · Rue Yassima, Pharmacie Bakkali · Tétouan 93000, Maroc</p>
+      <span>Site réalisé par <a href="https://fasopost.com" target="_blank">Fasopost Digital</a></span>
+    </div>
+  </div>
+</footer>
+<!--==============================
+        All Js File
+    ============================== -->
+  <!-- Jquery -->
+  <script src="../js/vendor/jquery-3.7.1.min.js"></script>
+  <!-- Bootstrap -->
+  <script src="../js/bootstrap.min.js"></script>
+  <!-- WOW.js Animation -->
+  <script src="../js/wow.min.js"></script>
+  <!-- Magnific Popup -->
+  <script src="../js/jquery.magnific-popup.min.js"></script>
+  <!-- GSAP -->
+  <script src="../js/gsap.min.js"></script>
+  <script src="../js/ScrollTrigger.min.js"></script>
+  <script src="../js/gsap-scroll-to-plugin.js"></script>
+  <script src="../js/SplitText.js"></script>
+  <script src="../js/lenis.min.js"></script>
+  <!-- Countdown -->
+  <script src="../js/flipperCount.js"></script>
+  <!-- Swiper Slider -->
+  <script src="../js/swiper-bundle.js"></script>
+  <!-- Main Js File -->
+  <script src="../js/main.js"></script>
+  <script src="../js/school-core.js"></script>
+</body>
+
+
+
+</html>

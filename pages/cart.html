@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <title>My Cart - Groupe Scolaire La Victoire</title>
+  <meta name="author" content="Groupe Scolaire La Victoire">
+  <meta name="description" content="Site officiel du Groupe Scolaire La Victoire à Tétouan. Crèche, Maternelle, Primaire.">
+  <meta name="keywords" content="école La Victoire, école privée Tétouan, crèche Tétouan, maternelle Tétouan, primaire Tétouan">
+  <meta name="robots" content="INDEX,FOLLOW">
+  <!-- Mobile Specific Metas -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Favicons - Place favicon.ico in the root directory -->
+  <link rel="apple-touch-icon" sizes="57x57" href="../images/favicons/apple-icon-57x57.png">
+  <link rel="apple-touch-icon" sizes="60x60" href="../images/favicons/apple-icon-60x60.png">
+  <link rel="apple-touch-icon" sizes="72x72" href="../images/favicons/apple-icon-72x72.png">
+  <link rel="apple-touch-icon" sizes="76x76" href="../images/favicons/apple-icon-76x76.png">
+  <link rel="apple-touch-icon" sizes="114x114" href="../images/favicons/apple-icon-114x114.png">
+  <link rel="apple-touch-icon" sizes="120x120" href="../images/favicons/apple-icon-120x120.png">
+  <link rel="apple-touch-icon" sizes="144x144" href="../images/favicons/apple-icon-144x144.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="../images/favicons/apple-icon-152x152.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../images/favicons/apple-icon-180x180.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/favicons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="../images/favicons/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../images/favicons/favicon-16x16.png">
+  <link rel="manifest" href="../images/favicons/manifest.json">
+  <meta name="msapplication-TileColor" content="#ffffff">
+  <meta name="msapplication-TileImage" content="../images/favicons/ms-icon-144x144.png">
+  <meta name="theme-color" content="#ffffff">
+  
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+  
+  <!--==============================
+	    All CSS File
+	============================== -->
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="../css/bootstrap.min.css">
+  <!-- Fontawesome Icon -->
+  <link rel="stylesheet" href="../css/fontawesome.min.css">
+  <!-- Magnific Popup -->
+  <link rel="stylesheet" href="../css/magnific-popup.min.css">
+  <!-- Slick Slider -->
+  <link rel="stylesheet" href="../css/swiper-bundle.css">
+  <!-- animate css -->
+  <link rel="stylesheet" href="../css/animate.min.css">
+  <!-- Theme Custom CSS -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/school-theme.css">
+</head>
+
+<body>
+
+<!-- HEADER TOP -->
+<div class="header-top">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+      <p class="mb-0">École Privée d'Excellence — <strong>Crèche · Maternelle · Primaire</strong> à Tétouan</p>
+      <ul class="header-contact-list">
+        <li><i class="fal fa-envelope"></i><a href="mailto:contact@groupelavictoire.com">contact@groupelavictoire.com</a></li>
+        <li><i class="far fa-phone-alt"></i><a href="tel:0638915302">06 38 91 53 02</a></li>
+        <li><i class="fa-regular fa-location-dot"></i>Rue Yassima, Tétouan</li>
+      </ul>
+    </div>
+  </div>
+</div>
+<!-- MAIN HEADER -->
+<header class="main-header">
+  <div class="container">
+    <a href="../index.html#hero" class="header-logo">
+      <img src="../images/logo-lavictoire.jpg" alt="Logo La Victoire">
+    </a>
+    <nav>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="../index.html#hero">Accueil</a></li>
+        <li><a href="../index.html#about">L'École</a></li>
+        <li><a href="../index.html#cycles">Programmes</a></li>
+        <li><a href="../index.html#activities">Vie Scolaire</a></li>
+        <li><a href="../index.html#transport">Transport</a></li>
+        <li><a href="gallery.html">Galerie</a></li>
+        <li><a href="contact.html" class="nav-cta"><i class="fas fa-pen me-1"></i>Inscriptions</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger" id="ham" onclick="toggleMob()"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobMenu">
+    <a href="../index.html#hero" onclick="toggleMob()">Accueil</a>
+    <a href="../index.html#about" onclick="toggleMob()">L'École</a>
+    <a href="../index.html#cycles" onclick="toggleMob()">Programmes</a>
+    <a href="../index.html#activities" onclick="toggleMob()">Vie Scolaire</a>
+    <a href="gallery.html" onclick="toggleMob()">Galerie</a>
+    <a href="contact.html" onclick="toggleMob()">Inscriptions</a>
+  </div>
+</header>
+<div class="breadcrumb-wrapper z-index-common overflow-hidden">
+    <div class="vs-balls vs-balls--screen" data-balls-bottom="-6px" data-balls-color="#ffffff"></div>
+    <div class="breadcrumb-wrapper__bg wow animate__fadeInUp" data-wow-delay="0.15s" data-vs-gsap-parallax-speed="2"
+      data-vs-gsap-parallax-zoom>
+      <img src="../images/bg/breadcrumb-bg-3.jpg" alt="session bg">
+    </div>
+    <div class="container">
+      <div class="breadcrumb-wrapper__content wow animate__fadeInUp" data-wow-delay="0.45s">
+        <h1 class="breadcrumb-wrapper__title">My Cart</h1>
+        <div class="breadcrumb-wrapper__menu--wrap">
+          <ul class="breadcrumb-wrapper__menu">
+            <li class="breadcrumb-wrapper__menu--item"><a href="../index.html">Accueil</a></li>
+            <li class="breadcrumb-wrapper__menu--item">Cart</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Breadcrumb End -->
+  <!-- Class -->
+  <section class="vs-cart--page space space-extra-bottom z-index-common overflow-hidden">
+    <div class="vs-event--ele1">
+      <img src="../images/elements/events-page-ele1.png" alt="event page ele1">
+    </div>
+    <div class="vs-event--ele2">
+      <img src="../images/elements/events-page-ele2.png" alt="event page ele1">
+    </div>
+    <div class="container">
+      <div class="woocommerce-notices-wrapper">
+        <div class="woocommerce-message">Shipping costs updated.</div>
+      </div>
+      <form action="#" class="woocommerce-cart-form">
+        <table class="cart_table">
+          <thead>
+            <tr>
+              <th class="cart-col-image">Image</th>
+              <th class="cart-col-productname">Product Name</th>
+              <th class="cart-col-price">Price</th>
+              <th class="cart-col-quantity">Quantity</th>
+              <th class="cart-col-total">Total</th>
+              <th class="cart-col-remove">Remove</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="cart_item">
+              <td data-title="Product"><a class="cart-productimage" href="shop.html"><img width="100" height="95"
+                    src="../images/shop/shop-sidebar-1-1.png" alt="Image"></a></td>
+              <td data-title="Name" class="cart_table__product-name">
+                <a class="cart-productname" href="shop.html">Headphones Wireless...</a>
+              </td>
+              <td data-title="Price"><span class="amount"><bdi><span>$</span>250.00</bdi></span></td>
+              <td data-title="Quantity">
+                <div class="quantity style2">
+                  <div class="quantity__field quantity-container">
+                    <div class="quantity__buttons">
+                      <button class="quantity-minus qty-btn"><i class="fal fa-minus"></i></button>
+                      <input type="number" id="quantity1" class="qty-input" step="1" min="1" max="100" name="quantity"
+                        value="01" title="Qty">
+                      <button class="quantity-plus qty-btn"><i class="fal fa-plus"></i></button>
+                    </div>
+                  </div>
+                </div>
+              </td>
+              <td data-title="Total"><span class="amount"><bdi><span>$</span>250.00</bdi></span></td>
+              <td data-title="Remove"><a href="#" class="remove"><i class="fal fa-trash-alt"></i></a></td>
+            </tr>
+            <tr class="cart_item">
+              <td data-title="Product"><a class="cart-productimage" href="shop.html"><img width="100" height="95"
+                    src="../images/shop/shop-sidebar-1-2.png" alt="Image"></a></td>
+              <td data-title="Name" class="cart_table__product-name">
+                <a class="cart-productname" href="shop.html">Macbook Pro 16" Retina...</a>
+              </td>
+              <td data-title="Price"><span class="amount"><bdi><span>$</span>200.00</bdi></span></td>
+              <td data-title="Quantity">
+                <div class="quantity style2">
+                  <div class="quantity__field quantity-container">
+                    <div class="quantity__buttons">
+                      <button class="quantity-minus qty-btn"><i class="fal fa-minus"></i></button>
+                      <input type="number" id="quantity2" class="qty-input" step="1" min="1" max="100" name="quantity"
+                        value="01" title="Qty">
+                      <button class="quantity-plus qty-btn"><i class="fal fa-plus"></i></button>
+                    </div>
+                  </div>
+                </div>
+              </td>
+              <td data-title="Total"><span class="amount"><bdi><span>$</span>200.00</bdi></span></td>
+              <td data-title="Remove"><a href="#" class="remove"><i class="fal fa-trash-alt"></i></a></td>
+            </tr>
+            <tr class="cart_item">
+              <td data-title="Product"><a class="cart-productimage" href="shop.html"><img width="100" height="95"
+                    src="../images/shop/shop-sidebar-1-3.png" alt="Image"></a></td>
+              <td data-title="Name" class="cart_table__product-name">
+                <a class="cart-productname" href="shop.html">Airpods Wireless Bluetooth...</a>
+              </td>
+              <td data-title="Price"><span class="amount"><bdi><span>$</span>400.00</bdi></span></td>
+              <td data-title="Quantity">
+                <div class="quantity style2">
+                  <div class="quantity__field quantity-container">
+                    <div class="quantity__buttons">
+                      <button class="quantity-minus qty-btn"><i class="fal fa-minus"></i></button>
+                      <input type="number" id="quantity3" class="qty-input" step="1" min="1" max="100" name="quantity"
+                        value="01" title="Qty">
+                      <button class="quantity-plus qty-btn"><i class="fal fa-plus"></i></button>
+                    </div>
+                  </div>
+                </div>
+              </td>
+              <td data-title="Total"><span class="amount"><bdi><span>$</span>400.00</bdi></span></td>
+              <td data-title="Remove"><a href="#" class="remove"><i class="fal fa-trash-alt"></i></a></td>
+            </tr>
+            <tr>
+              <td colspan="6">
+                <div class="cart-footer-actions">
+                  <div class="vs-cart-coupon">
+                    <input id="vs-coupon" type="text" class="form-control" placeholder="Coupon Code...">
+                    <button type="submit" class="vs-btn"><span class="vs-btn__border"></span>Apply
+                      Coupon</button>
+                  </div>
+                  <div class="cart-footer-right">
+                    <button type="submit" class="vs-btn"><span class="vs-btn__border"></span>Update
+                      cart</button>
+                    <a href="shop.html" class="vs-btn vs-btn--style3"><span class="vs-btn__border"></span>Continue
+                      Shopping</a>
+                  </div>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </form>
+      <div class="row justify-content-end">
+        <div class="col-md-8 col-lg-7 col-xl-6">
+          <h2 class="h4 summary-title">Cart Totals</h2>
+          <table class="cart_totals">
+            <tbody>
+              <tr>
+                <td>Cart Subtotal</td>
+                <td data-title="Cart Subtotal"><span class="amount"><bdi><span>$</span>600.00</bdi></span>
+                </td>
+              </tr>
+              <tr class="shipping">
+                <th>Shipping and Handling</th>
+                <td data-title="Shipping and Handling">
+                  <ul class="woocommerce-shipping-methods list-unstyled pt-0 pb-0">
+                    <li><input type="radio" id="free_shipping" name="shipping_method" class="shipping_method"> <label
+                        for="free_shipping">Free
+                        shipping</label></li>
+                    <li><input type="radio" id="flat_rate" name="shipping_method" class="shipping_method"
+                        checked="checked"> <label for="flat_rate">Flat
+                        rate</label></li>
+                  </ul>
+                  <p class="woocommerce-shipping-destination">Shipping options will be updated during
+                    checkout.</p>
+                  <form action="#" method="post"><a href="#" class="shipping-calculator-button">Change
+                      address</a>
+                    <div class="shipping-calculator-form">
+                      <p class="form-row">
+                        <select class="form-select" id="calc_shipping_state" name="calc_shipping_state">
+                          <option value="AR">Argentina</option>
+                          <option value="AM">Armenia</option>
+                          <option value="BD" selected="selected">Bangladesh</option>
+                        </select>
+                      </p>
+                      <p><select class="form-select" id="calc_shipping_district" name="calc_shipping_district">
+                          <option value="">Select an option…</option>
+                          <option value="BD-05">Bagerhat</option>
+                          <option value="BD-01">Bandarban</option>
+                          <option value="BD-02">Barguna</option>
+                          <option value="BD-06">Barishal</option>
+                        </select></p>
+                      <p class="form-row"><input type="text" id="calc_shipping_city" class="form-control"
+                          placeholder="Town / City"></p>
+                      <p class="form-row"><input type="text" id="calc_shipping_postcode" class="form-control"
+                          placeholder="Postcode / ZIP"></p>
+                      <p><button class="vs-btn">Update</button></p>
+                    </div>
+                  </form>
+                </td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr class="order-total">
+                <td>Order Total</td>
+                <td data-title="Total"><strong><span class="amount"><bdi><span>$</span>600.00</bdi></span></strong></td>
+              </tr>
+            </tfoot>
+          </table>
+          <div class="wc-proceed-to-checkout mb-30"><a href="checkout.html" class="vs-btn"><span
+                class="vs-btn__border"></span>Proceed
+              to checkout</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Class end -->
+  
+<!-- FOOTER -->
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-xl-4 col-lg-4">
+        <div class="footer-logo">
+          <img src="../images/logo-lavictoire.jpg" alt="Logo La Victoire">
+        </div>
+        <p class="footer-about">École privée d'excellence — Crèche, Maternelle et Primaire. Trilinguisme, numérique, bienveillance à Tétouan, Maroc.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/EcoleLaVictoireEnseignementPrive" target="_blank" class="fsoc-btn"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/ecole.la.victoire" target="_blank" class="fsoc-btn"><i class="fab fa-instagram"></i></a>
+          <a href="http://www.groupelavictoire.com" target="_blank" class="fsoc-btn"><i class="fas fa-globe"></i></a>
+        </div>
+      </div>
+      <div class="col-xl-2 col-lg-2 col-sm-6">
+        <div class="footer-widget">
+          <h4>L'École</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html#about">Notre philosophie</a></li>
+            <li><a href="../index.html#securite">Sécurité & Hygiène</a></li>
+            <li><a href="../index.html#restau">Restauration</a></li>
+            <li><a href="gallery.html">Galerie photos</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-xl-2 col-lg-2 col-sm-6">
+        <div class="footer-widget">
+          <h4>Programmes</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html#cycles">Crèche (0–3 ans)</a></li>
+            <li><a href="../index.html#cycles">Maternelle (3–6 ans)</a></li>
+            <li><a href="../index.html#cycles">Primaire (6–12 ans)</a></li>
+            <li><a href="contact.html">Inscriptions</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-xl-4 col-lg-4">
+        <div class="footer-widget">
+          <h4>Nous contacter</h4>
+          <div class="footer-contact-item"><i class="fas fa-location-dot"></i><div><strong>Adresse</strong><span>Rue Yassima, face Pharmacie Bakkali<br>Tétouan 93000, Maroc</span></div></div>
+          <div class="footer-contact-item"><i class="fas fa-phone"></i><div><strong>Téléphone</strong><a href="tel:0638915302">06 38 91 53 02</a></div></div>
+          <div class="footer-contact-item"><i class="fas fa-envelope"></i><div><strong>Email</strong><a href="mailto:contact@groupelavictoire.com">contact@groupelavictoire.com</a></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 École La Victoire · Rue Yassima, Pharmacie Bakkali · Tétouan 93000, Maroc</p>
+      <span>Site réalisé par <a href="https://fasopost.com" target="_blank">Fasopost Digital</a></span>
+    </div>
+  </div>
+</footer>
+<!--==============================
+        All Js File
+    ============================== -->
+  <!-- Jquery -->
+  <script src="../js/vendor/jquery-3.7.1.min.js"></script>
+  <!-- Bootstrap -->
+  <script src="../js/bootstrap.min.js"></script>
+  <!-- WOW.js Animation -->
+  <script src="../js/wow.min.js"></script>
+  <!-- Magnific Popup -->
+  <script src="../js/jquery.magnific-popup.min.js"></script>
+  <!-- GSAP -->
+  <script src="../js/gsap.min.js"></script>
+  <script src="../js/ScrollTrigger.min.js"></script>
+  <script src="../js/gsap-scroll-to-plugin.js"></script>
+  <script src="../js/SplitText.js"></script>
+  <script src="../js/lenis.min.js"></script>
+  <!-- Countdown -->
+  <script src="../js/flipperCount.js"></script>
+  <!-- Swiper Slider -->
+  <script src="../js/swiper-bundle.js"></script>
+  <!-- Main Js File -->
+  <script src="../js/main.js"></script>
+  <script src="../js/school-core.js"></script>
+</body>
+
+
+
+</html>

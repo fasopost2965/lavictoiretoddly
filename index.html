@@ -1,0 +1,658 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>École La Victoire – Crèche · Maternelle · Primaire · Tétouan</title>
+<meta name="author" content="École La Victoire">
+<meta name="description" content="Site officiel du Groupe Scolaire La Victoire à Tétouan. Crèche, Maternelle, Primaire.">
+<meta name="keywords" content="école La Victoire, école privée Tétouan, crèche Tétouan, maternelle Tétouan, primaire Tétouan">
+<meta name="robots" content="INDEX,FOLLOW">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;1,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/school-theme.css">
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+  <div class="pre-spinner"></div>
+  <img class="pre-logo" src="images/logo-lavictoire.jpg" alt="Logo La Victoire">
+  <p class="pre-txt">La Victoire · Tétouan</p>
+</div>
+
+<div id="pbar"></div>
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fas fa-arrow-up"></i></button>
+<div id="toast"></div>
+
+<!-- HEADER TOP -->
+<div class="header-top">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+      <p class="mb-0">École Privée d'Excellence — <strong>Crèche · Maternelle · Primaire</strong> à Tétouan</p>
+      <ul class="header-contact-list">
+        <li><i class="fal fa-envelope"></i><a href="mailto:contact@groupelavictoire.com">contact@groupelavictoire.com</a></li>
+        <li><i class="far fa-phone-alt"></i><a href="tel:0638915302">06 38 91 53 02</a></li>
+        <li><i class="fa-regular fa-location-dot"></i>Rue Yassima, Tétouan</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN HEADER -->
+<header class="main-header">
+  <div class="container">
+    <a href="#hero" class="header-logo">
+      <img src="images/logo-lavictoire.jpg" alt="Logo La Victoire">
+    </a>
+    <nav>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#hero">Accueil</a></li>
+        <li><a href="#about">L'École</a></li>
+        <li><a href="#cycles">Programmes</a></li>
+        <li><a href="#activities">Vie Scolaire</a></li>
+        <li><a href="#transport">Transport</a></li>
+        <li><a href="#digital">Numérique</a></li>
+        <li><a href="#galerie">Galerie</a></li>
+        <li><a href="#inscriptions" class="nav-cta"><i class="fas fa-pen me-1"></i>Inscriptions</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger" id="ham" onclick="toggleMob()"><span></span><span></span><span></span></button>
+  </div>
+  <div class="container"><div class="mobile-menu" id="mobMenu">
+    <a href="#hero" onclick="toggleMob()">Accueil</a>
+    <a href="#about" onclick="toggleMob()">L'École</a>
+    <a href="#cycles" onclick="toggleMob()">Programmes</a>
+    <a href="#activities" onclick="toggleMob()">Vie Scolaire</a>
+    <a href="#transport" onclick="toggleMob()">Transport</a>
+    <a href="#digital" onclick="toggleMob()">Numérique</a>
+    <a href="#galerie" onclick="toggleMob()">Galerie</a>
+    <a href="#inscriptions" onclick="toggleMob()">Inscriptions</a>
+    <a href="#contact" onclick="toggleMob()">Contact</a>
+  </div></div>
+</header>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• HERO â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="hero-section" id="hero">
+  <div class="shape-blob hero-blob-1"></div>
+  <div class="shape-blob hero-blob-2"></div>
+  <div class="shape-blob hero-blob-3"></div>
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6 rv-l">
+        <div class="hero-content">
+          <h1>Un lieu heureux pour <span>grandir</span> et apprendre</h1>
+          <p>École privée d'excellence à Tétouan — Crèche, Maternelle et Primaire. Un parcours bienveillant, trilingue et résolument moderne pour votre enfant.</p>
+          <div class="hero-buttons">
+            <a href="#inscriptions" class="theme-btn"><i class="fas fa-pen"></i> Inscrire mon enfant</a>
+            <a href="#about" class="theme-btn style-2"><i class="fas fa-arrow-right"></i> Découvrir l'école</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hstat-box rv" style="transition-delay:.1s"><div class="hstat-icon hi1"><i class="fas fa-earth-africa"></i></div><div><span class="hstat-v counter" data-t="3" data-s="">3</span><span class="hstat-l">Langues</span></div></div>
+            <div class="hstat-box rv" style="transition-delay:.15s"><div class="hstat-icon hi2"><i class="fas fa-children"></i></div><div><span class="hstat-v counter" data-t="200" data-s="+">200+</span><span class="hstat-l">Élèves</span></div></div>
+            <div class="hstat-box rv" style="transition-delay:.2s"><div class="hstat-icon hi3"><i class="fas fa-bus"></i></div><div><span class="hstat-v counter" data-t="2" data-s="">2</span><span class="hstat-l">Bus scolaires</span></div></div>
+            <div class="hstat-box rv" style="transition-delay:.25s"><div class="hstat-icon hi4"><i class="fas fa-heart"></i></div><div><span class="hstat-v counter" data-t="95" data-s="%">95%</span><span class="hstat-l">Satisfaction</span></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 rv-r">
+        <div class="hero-img-wrap">
+          <img class="hero-main-img lazy" src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=80&auto=format" alt="Enfants à l'École La Victoire">
+          <div class="hero-float-badge">
+            <div class="hfb-ico"><i class="fas fa-graduation-cap" style="color:var(--primary-dark)"></i></div>
+            <div class="hfb-txt"><strong>Trilinguisme</strong><span>Arabe · FranÃ§ais · Anglais</span></div>
+          </div>
+          <div class="hero-float-badge2">
+            <span class="hfb2-num">100%</span>
+            <span class="hfb2-txt">En ligne</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• ABOUT â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="about-section section-padding" id="about">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6 rv-l">
+        <div class="about-img-box">
+          <img class="about-main-img lazy" src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=700&q=80&auto=format" alt="Philosophie La Victoire">
+          <div class="about-counter-badge">
+            <span class="acb-num counter" data-t="5" data-s=""><span class="acb-plus">+</span>5</span>
+            <span class="acb-txt">Années de<br>confiance</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 rv-r">
+        <div class="section-title text-start">
+          <span class="sub-title sub-bg-1"><i class="fas fa-school me-2"></i>Ã€ propos de nous</span>
+          <h2>Sûr, épanouissant & <span>éducatif</span> — tout ce dont votre enfant a besoin</h2>
+        </div>
+        <p class="mt-3">Fondée avec passion à Tétouan, l'École La Victoire propose un parcours éducatif d'excellence de la crèche au primaire. Notre philosophie place l'enfant au cÅ“ur de chaque décision — bienveillance, autonomie et ouverture sur le monde.</p>
+        <div class="about-check-list">
+          <div class="acl-item"><i class="fas fa-check"></i>Apprentissage actif & créatif</div>
+          <div class="acl-item"><i class="fas fa-check"></i>Sécurité & vidéosurveillance</div>
+          <div class="acl-item"><i class="fas fa-check"></i>Effectif maÃ®trisé</div>
+          <div class="acl-item"><i class="fas fa-check"></i>Trilinguisme naturel</div>
+          <div class="acl-item"><i class="fas fa-check"></i>Sorties au Parc de Nakata</div>
+          <div class="acl-item"><i class="fas fa-check"></i>École 100% digitale</div>
+        </div>
+        <div class="progress-wrap">
+          <div class="pro-item">
+            <div class="pro-head"><h4>Trilinguisme & Ouverture culturelle</h4><span>95%</span></div>
+            <div class="progress"><div class="progress-bar pb-gold" data-w="95" style="width:0%"></div></div>
+          </div>
+          <div class="pro-item">
+            <div class="pro-head"><h4>Développement global de l'enfant</h4><span>90%</span></div>
+            <div class="progress"><div class="progress-bar pb-pink" data-w="90" style="width:0%"></div></div>
+          </div>
+          <div class="pro-item">
+            <div class="pro-head"><h4>Satisfaction des familles</h4><span>95%</span></div>
+            <div class="progress"><div class="progress-bar pb-green" data-w="95" style="width:0%"></div></div>
+          </div>
+        </div>
+        <div class="mt-4"><a href="#inscriptions" class="theme-btn"><i class="fas fa-pen"></i> Inscrire mon enfant</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• CYCLES / PROGRAMMES â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="program-section section-padding" id="cycles">
+  <div class="shape-blob prog-blob-1"></div>
+  <div class="shape-blob prog-blob-2"></div>
+  <div class="container">
+    <div class="section-title text-center rv">
+      <span class="sub-title sub-bg-1"><i class="fas fa-graduation-cap me-2"></i>Nos Programmes</span>
+      <h2>De la crèche au <span>primaire</span></h2>
+      <p>Un parcours cohérent et progressif pour chaque enfant, de 0 à 12 ans.</p>
+    </div>
+    <div class="row g-4 mt-2">
+      <div class="col-xl-4 col-lg-4 col-md-6 rv" style="transition-delay:.05s">
+        <div class="program-card pc-gold h-100">
+          <div class="prog-icon pci-gold"><i class="fas fa-baby" style="color:var(--primary-dark)"></i></div>
+          <div class="age-tag at-gold">0 – 3 ans</div>
+          <h3>Crèche</h3>
+          <p>Un cadre sécurisant pour les tout-petits, avec des éducatrices spécialisées et un éveil sensoriel adapté à chaque Ã¢ge.</p>
+          <ul class="prog-list">
+            <li><i class="fas fa-check-circle"></i>Éveil sensoriel et moteur</li>
+            <li><i class="fas fa-check-circle"></i>Éducatrices spécialisées</li>
+            <li><i class="fas fa-check-circle"></i>Premiers contacts avec les langues</li>
+            <li><i class="fas fa-check-circle"></i>Rythmes et alimentation adaptés</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-xl-4 col-lg-4 col-md-6 rv" style="transition-delay:.1s">
+        <div class="program-card pc-green h-100">
+          <div class="prog-icon pci-green"><i class="fas fa-child" style="color:#0D7A4A"></i></div>
+          <div class="age-tag at-green">3 – 6 ans</div>
+          <h3>Maternelle</h3>
+          <p>Pédagogie active et ludique, immersion trilingue naturelle et développement de l'autonomie dans un cadre bienveillant.</p>
+          <ul class="prog-list">
+            <li><i class="fas fa-check-circle"></i>Pédagogie active et participative</li>
+            <li><i class="fas fa-check-circle"></i>Immersion Ar · Fr · En</li>
+            <li><i class="fas fa-check-circle"></i>Éveil artistique & expression corporelle</li>
+            <li><i class="fas fa-check-circle"></i>Initiation au numérique</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-xl-4 col-lg-4 col-md-6 rv" style="transition-delay:.15s">
+        <div class="program-card pc-blue h-100">
+          <div class="prog-icon pci-blue"><i class="fas fa-book-open" style="color:#1A56CC"></i></div>
+          <div class="age-tag at-blue">6 – 12 ans</div>
+          <h3>Primaire</h3>
+          <p>MaÃ®trise solide des fondamentaux, renforcement des trois langues, leadership et projets interdisciplinaires.</p>
+          <ul class="prog-list">
+            <li><i class="fas fa-check-circle"></i>Fondamentaux solides</li>
+            <li><i class="fas fa-check-circle"></i>Trois langues renforcées</li>
+            <li><i class="fas fa-check-circle"></i>Leadership & esprit critique</li>
+            <li><i class="fas fa-check-circle"></i>Informatique & culture numérique</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="mt-5 p-4 rounded-4 border rv" style="background:var(--cream)">
+      <div class="row align-items-center g-3">
+        <div class="col-md-8"><p class="mb-0 fw-bold text-dark"><i class="fas fa-check-circle me-2 text-warning"></i>Discipline positive · Trilinguisme · Effectif maÃ®trisé · Communication transparente · Sorties pédagogiques</p></div>
+        <div class="col-md-4 text-md-end"><div class="d-flex gap-2 justify-content-md-end flex-wrap"><span class="badge-active px-3 py-2 rounded-pill fw-bold fs-6">ðŸ‡²ðŸ‡¦ Arabe</span><span class="badge-active px-3 py-2 rounded-pill fw-bold fs-6">ðŸ‡«ðŸ‡· FranÃ§ais</span><span class="badge-active px-3 py-2 rounded-pill fw-bold fs-6">ðŸ‡¬ðŸ‡§ Anglais</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• ACTIVITIES â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="activities-section section-padding" id="activities">
+  <div class="act-blob act-blob-1"></div>
+  <div class="act-blob act-blob-2"></div>
+  <div class="container" style="position:relative;z-index:1">
+    <div class="section-title text-center rv">
+      <span class="sub-title sub-bg-white"><i class="fas fa-rainbow me-2"></i>Développement global</span>
+      <h2 class="text-white">Vie de l'École & <span style="color:var(--primary)">Éveil</span></h2>
+      <p class="text-white-50">Bien plus qu'une école — un espace de vie, de création et de découverte.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-xl-2 col-lg-4 col-md-4 col-sm-6 rv" style="transition-delay:.04s"><div class="activity-card"><div class="act-img"><img class="lazy" src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=400&q=80&auto=format" alt="Tech"><div class="act-badge">ðŸ’»</div></div><div class="act-body"><h3>Technologie</h3><ul><li><i class="fas fa-chevron-right"></i>Informatique</li><li><i class="fas fa-chevron-right"></i>Tableaux intelligents</li><li><i class="fas fa-chevron-right"></i>Wi-Fi</li></ul></div></div></div>
+      <div class="col-xl-2 col-lg-4 col-md-4 col-sm-6 rv" style="transition-delay:.08s"><div class="activity-card"><div class="act-img"><img class="lazy" src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=400&q=80&auto=format" alt="Art"><div class="act-badge">ðŸŽ¨</div></div><div class="act-body"><h3>Arts</h3><ul><li><i class="fas fa-chevron-right"></i>Arts plastiques</li><li><i class="fas fa-chevron-right"></i>Éveil musical</li><li><i class="fas fa-chevron-right"></i>Bibliothèque</li></ul></div></div></div>
+      <div class="col-xl-2 col-lg-4 col-md-4 col-sm-6 rv" style="transition-delay:.12s"><div class="activity-card"><div class="act-img"><img class="lazy" src="https://images.unsplash.com/photo-1551966775-a4ddc8df052b?w=400&q=80&auto=format" alt="Sport"><div class="act-badge">ðŸƒ</div></div><div class="act-body"><h3>Sport</h3><ul><li><i class="fas fa-chevron-right"></i>EPS</li><li><i class="fas fa-chevron-right"></i>Psychomotricité</li><li><i class="fas fa-chevron-right"></i>Expression corp.</li></ul></div></div></div>
+      <div class="col-xl-2 col-lg-4 col-md-4 col-sm-6 rv" style="transition-delay:.16s"><div class="activity-card"><div class="act-img"><img class="lazy" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&q=80&auto=format" alt="Nature"><div class="act-badge">ðŸŒ³</div></div><div class="act-body"><h3>Nature</h3><ul><li><i class="fas fa-chevron-right"></i>Parc de Nakata</li><li><i class="fas fa-chevron-right"></i>Sorties terrain</li><li><i class="fas fa-chevron-right"></i>Environnement</li></ul></div></div></div>
+      <div class="col-xl-2 col-lg-4 col-md-4 col-sm-6 rv" style="transition-delay:.2s"><div class="activity-card"><div class="act-img"><img class="lazy" src="https://images.unsplash.com/photo-1492538368677-f6e0afe31dcc?w=400&q=80&auto=format" alt="Spectacles"><div class="act-badge">ðŸŽ­</div></div><div class="act-body"><h3>Spectacles</h3><ul><li><i class="fas fa-chevron-right"></i>Fin d'année</li><li><i class="fas fa-chevron-right"></i>Projets créatifs</li><li><i class="fas fa-chevron-right"></i>FÃªtes scolaires</li></ul></div></div></div>
+      <div class="col-xl-2 col-lg-4 col-md-4 col-sm-6 rv" style="transition-delay:.24s"><div class="activity-card"><div class="act-img"><img class="lazy" src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=400&q=80&auto=format" alt="Réussites"><div class="act-badge">ðŸ†</div></div><div class="act-body"><h3>Réussites</h3><ul><i class="fas fa-chevron-right"></i>Diplômes</li><li><i class="fas fa-chevron-right"></i>Tableaux d'honneur</li><li><i class="fas fa-chevron-right"></i>Portes ouvertes</li></ul></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• CHOOSE / SECURITY â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="choose-section section-padding" id="securite">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6 rv-l">
+        <div class="choose-img-stack">
+          <img class="ci-main lazy" src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=700&q=80&auto=format" alt="Sécurité La Victoire">
+          <img class="ci-float lazy" src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&q=80&auto=format" alt="Enfants heureux">
+        </div>
+      </div>
+      <div class="col-lg-6 rv-r">
+        <div class="section-title text-start">
+          <span class="sub-title sub-bg-2"><i class="fas fa-shield-halved me-2"></i>Sécurité & Hygiène</span>
+          <h2>Votre enfant en toute <span>sécurité</span></h2>
+        </div>
+        <p class="mt-3 mb-4">Un environnement sûr, propre et surveillé — parce que la sécurité de vos enfants est notre priorité absolue, chaque jour.</p>
+        <div class="choose-cards">
+          <div class="choose-card rv" style="transition-delay:.05s"><div class="cc-ico cci1"><i class="fas fa-video"></i></div><div><h4>Vidéosurveillance complète</h4><p>Caméras dans toutes les salles de classe, couloirs et espaces communs. Système actif 24h/24.</p></div></div>
+          <div class="choose-card rv" style="transition-delay:.1s"><div class="cc-ico cci2"><i class="fas fa-door-closed"></i></div><div><h4>Accès sécurisé & contrôlé</h4><p>Entrée unique contrôlée. Sortie uniquement avec un adulte autorisé par la famille.</p></div></div>
+          <div class="choose-card rv" style="transition-delay:.15s"><div class="cc-ico cci3"><i class="fas fa-soap"></i></div><div><h4>Hygiène & Propreté irréprochable</h4><p>Toilettes nettoyées plusieurs fois par jour. Savon, gel hydroalcoolique. Nettoyage professionnel quotidien.</p></div></div>
+          <div class="choose-card rv" style="transition-delay:.2s"><div class="cc-ico cci4"><i class="fas fa-first-aid"></i></div><div><h4>Infirmerie & Protocole santé</h4><p>Espace infirmerie équipé. Personnel formé aux premiers secours. Protocole d'urgence strict.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• COUNTER â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="counter-section">
+  <div class="container">
+    <div class="row">
+      <div class="col-6 col-lg-3"><div class="counter-item rv-s"><span class="counter-icon"><i class="fas fa-children"></i></span><span class="counter-num counter" data-t="200" data-s="+">200+</span><span class="counter-label">Élèves accompagnés</span><span class="counter-sub">Chaque année scolaire</span></div></div>
+      <div class="col-6 col-lg-3"><div class="counter-item rv-s" style="transition-delay:.07s"><span class="counter-icon"><i class="fas fa-earth-africa"></i></span><span class="counter-num counter" data-t="3" data-s="">3</span><span class="counter-label">Langues enseignées</span><span class="counter-sub">Arabe · FranÃ§ais · Anglais</span></div></div>
+      <div class="col-6 col-lg-3"><div class="counter-item rv-s" style="transition-delay:.14s"><span class="counter-icon"><i class="fas fa-bus"></i></span><span class="counter-num counter" data-t="2" data-s="">2</span><span class="counter-label">Bus scolaires</span><span class="counter-sub">Desservant Tétouan</span></div></div>
+      <div class="col-6 col-lg-3"><div class="counter-item rv-s" style="transition-delay:.21s"><span class="counter-icon"><i class="fas fa-heart"></i></span><span class="counter-num counter" data-t="95" data-s="%">95%</span><span class="counter-label">Satisfaction parents</span><span class="counter-sub">EnquÃªte annuelle</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• TRANSPORT â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="transport-section section-padding" id="transport">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6 order-lg-2 rv-r">
+        <div class="section-title text-start">
+          <span class="sub-title sub-bg-3"><i class="fas fa-bus me-2"></i>Mobilité scolaire</span>
+          <h2>Deux bus pour <span>votre tranquillité</span></h2>
+        </div>
+        <p class="mt-3 mb-4">L'École La Victoire met à disposition deux bus scolaires desservant les principaux quartiers de Tétouan. Chaque trajet est encadré pour garantir la sécurité et le confort de vos enfants.</p>
+        <ul class="transport-features">
+          <li><i class="fas fa-shield-halved"></i>Sécurité maximale : ceintures & encadrement adulte</li>
+          <li><i class="fas fa-route"></i>Itinéraires couvrant Tétouan</li>
+          <li><i class="fas fa-clock"></i>Horaires fixes, ponctualité garantie</li>
+          <li><i class="fab fa-whatsapp"></i>Communication WhatsApp avec les chauffeurs</li>
+          <li><i class="fas fa-map-location-dot"></i>Renseignements : 06 38 91 53 02</li>
+        </ul>
+      </div>
+      <div class="col-lg-6 order-lg-1 rv-l">
+        <div class="transport-img-box">
+          <img class="tr-main lazy" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=80&auto=format" alt="Bus scolaire La Victoire">
+          <img class="tr-float lazy" src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=400&q=80&auto=format" alt="Transport scolaire">
+          <div class="tr-num-badge"><span class="tnb-num">2</span><span class="tnb-txt">Bus<br>scolaires</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• RESTAURATION â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="restau-section section-padding" id="restau">
+  <div class="container">
+    <div class="section-title text-center rv">
+      <span class="sub-title sub-bg-6"><i class="fas fa-utensils me-2"></i>Restauration & Épicerie</span>
+      <h2>Bien manger <span>à l'école</span></h2>
+      <p>Un réfectoire convivial et une mini-épicerie pour accompagner les élèves tout au long de la journée.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 rv" style="transition-delay:.06s">
+        <div class="restau-card">
+          <div class="restau-img"><img class="lazy" src="https://images.unsplash.com/photo-1567521464027-f127ff144326?w=600&q=80&auto=format" alt="Réfectoire scolaire"></div>
+          <div class="restau-body">
+            <h3><i class="fas fa-bowl-food me-2" style="color:var(--primary)"></i>Salle de Réfectoire</h3>
+            <p>Un espace de repas agréable, calme et propre oÃ¹ les élèves déjeunent dans de bonnes conditions. L'école encourage la convivialité et le bon comportement à table.</p>
+            <ul class="feature-list">
+              <li><i class="fas fa-check-circle"></i>Espace lumineux et bien ventilé</li>
+              <li><i class="fas fa-check-circle"></i>Tables adaptées à l'Ã¢ge des enfants</li>
+              <li><i class="fas fa-check-circle"></i>Encadrement permanent pendant le repas</li>
+              <li><i class="fas fa-check-circle"></i>Nettoyage et désinfection quotidiens</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 rv" style="transition-delay:.12s">
+        <div class="restau-card">
+          <div class="restau-img"><img class="lazy" src="https://images.unsplash.com/photo-1590779033100-9f60a05a013d?w=600&q=80&auto=format" alt="Mini épicerie école"></div>
+          <div class="restau-body">
+            <h3><i class="fas fa-store me-2" style="color:var(--green)"></i>Mini-Épicerie Scolaire</h3>
+            <p>Une mini-épicerie interne oÃ¹ les élèves peuvent acheter des snacks et boissons sains pendant les pauses, dans un cadre supervisé et accessible.</p>
+            <ul class="feature-list">
+              <li><i class="fas fa-check-circle"></i>Produits sains et adaptés aux enfants</li>
+              <li><i class="fas fa-check-circle"></i>Accessible pendant les récréations</li>
+              <li><i class="fas fa-check-circle"></i>Supervision permanente du personnel</li>
+              <li><i class="fas fa-check-circle"></i>Tarifs accessibles, paiement simple</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• DIGITAL â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="digital-section section-padding" id="digital">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6 rv-l">
+        <div class="section-title text-start">
+          <span class="sub-title sub-bg-white"><i class="fas fa-microchip me-2"></i>Notre avantage numérique</span>
+          <h2 class="text-white">Une école résolument <span>digitale</span></h2>
+        </div>
+        <p class="mt-3 mb-4" style="color:rgba(255,255,255,.55)">Le digital est au cÅ“ur de notre projet — une vraie infrastructure au service des familles et des apprentissages, construite pour durer.</p>
+        <div class="digital-feature"><div class="df-icon"><i class="fas fa-file-pen" style="color:var(--primary)"></i></div><div><p class="df-title">Inscriptions 100% en ligne</p><p class="df-text">Procédure d'admission entièrement digitale, simple, rapide et sécurisée.</p></div></div>
+        <div class="digital-feature"><div class="df-icon"><i class="fas fa-credit-card" style="color:var(--primary)"></i></div><div><p class="df-title">Paiement de scolarité digital</p><p class="df-text">Règlement sécurisé en ligne avec reÃ§us automatiques.</p></div></div>
+        <div class="digital-feature"><div class="df-icon"><i class="fas fa-chalkboard-user" style="color:var(--primary)"></i></div><div><p class="df-title">Salles connectées & équipées</p><p class="df-text">Tableaux intelligents, vidéoprojecteurs et Wi-Fi haut débit dans chaque classe.</p></div></div>
+      </div>
+      <div class="col-lg-6 rv-r">
+        <div class="digital-panel">
+          <div class="dp-header"><div class="dp-logo"><i class="fas fa-school" style="color:#fff;font-size:22px"></i></div><div class="dp-title"><strong>École La Victoire</strong><span>Tableau de bord administratif</span></div></div>
+          <div class="dp-rows">
+            <div class="dp-row"><div class="dp-rl"><i class="fas fa-circle-check" style="color:var(--green)"></i>Inscriptions en ligne</div><span class="badge-active">Actif</span></div>
+            <div class="dp-row"><div class="dp-rl"><i class="fas fa-circle-check" style="color:var(--green)"></i>Paiement digital sécurisé</div><span class="badge-active">Actif</span></div>
+            <div class="dp-row"><div class="dp-rl"><i class="fas fa-circle-check" style="color:var(--green)"></i>Salles équipées & connectées</div><span class="badge-active">Actif</span></div>
+            <div class="dp-row dim"><div class="dp-rl"><i class="far fa-clock" style="color:var(--primary)"></i>Espace parents numérique</div><span class="badge-soon">Bientôt</span></div>
+            <div class="dp-row dim"><div class="dp-rl"><i class="far fa-clock" style="color:var(--primary)"></i>Suivi pédagogique en ligne</div><span class="badge-soon">Bientôt</span></div>
+          </div>
+          <p class="mt-4 mb-2" style="font-size:11px;font-weight:800;color:rgba(255,255,255,.4);letter-spacing:.1em;text-transform:uppercase">Équipements en classe</p>
+          <div class="d-flex flex-wrap gap-2">
+            <span class="badge-soon px-3 py-2 rounded-pill"><i class="fas fa-display me-1"></i>Vidéoprojecteurs</span>
+            <span class="badge-soon px-3 py-2 rounded-pill"><i class="fas fa-chalkboard-user me-1"></i>Tableaux intelligents</span>
+            <span class="badge-soon px-3 py-2 rounded-pill"><i class="fas fa-wifi me-1"></i>Wi-Fi</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• TESTIMONIALS â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="testimonial-section section-padding" id="temoignages">
+  <div class="testi-blob testi-blob-1"></div>
+  <div class="testi-blob testi-blob-2"></div>
+  <div class="container">
+    <div class="section-title text-center rv">
+      <span class="sub-title sub-bg-2"><i class="fas fa-quote-left me-2"></i>Paroles de familles</span>
+      <h2>Ce que disent <span>nos parents</span></h2>
+      <p>La confiance de nos familles est notre plus belle récompense.</p>
+    </div>
+    <div class="row g-4 mt-2">
+      <div class="col-lg-4 col-md-6 rv" style="transition-delay:.05s"><div class="testi-card"><span class="testi-quote">"</span><p class="testi-text">Depuis que ma fille est à La Victoire, elle s'épanouit chaque jour. Elle rentre en chantant des chansons en trois langues — c'est magique !</p><div class="testi-stars">â˜…â˜…â˜…â˜…â˜…</div><div class="testi-author"><img class="testi-avatar lazy" src="https://i.pravatar.cc/96?img=47" alt="Salma"><div><span class="testi-name">Salma B.</span><span class="testi-role">Maman de Nour · Maternelle</span></div></div></div></div>
+      <div class="col-lg-4 col-md-6 rv" style="transition-delay:.1s"><div class="testi-card"><span class="testi-quote">"</span><p class="testi-text">L'inscription en ligne était simple et rapide. Recontactés le lendemain mÃªme — la visite de l'école nous a convaincus immédiatement.</p><div class="testi-stars">â˜…â˜…â˜…â˜…â˜…</div><div class="testi-author"><img class="testi-avatar lazy" src="https://i.pravatar.cc/96?img=12" alt="Youssef"><div><span class="testi-name">Youssef E.</span><span class="testi-role">Papa de Hamza · CP</span></div></div></div></div>
+      <div class="col-lg-4 col-md-6 rv" style="transition-delay:.15s"><div class="testi-card"><span class="testi-quote">"</span><p class="testi-text">L'équipe pédagogique est exceptionnelle. Mon fils timide est devenu un enfant confiant, curieux et passionné par l'apprentissage. Merci.</p><div class="testi-stars">â˜…â˜…â˜…â˜…â˜…</div><div class="testi-author"><img class="testi-avatar lazy" src="https://i.pravatar.cc/96?img=36" alt="Rachida"><div><span class="testi-name">Rachida A.</span><span class="testi-role">Maman d'Adam · CE1</span></div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• GALLERY â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="gallery-section section-padding" id="galerie">
+  <div class="container">
+    <div class="section-title text-center rv">
+      <span class="sub-title sub-bg-3"><i class="fas fa-images me-2"></i>Notre école en images</span>
+      <h2>Galerie <span>Photos</span></h2>
+      <p>Des espaces et des moments pensés pour la joie d'apprendre. Galerie prÃªte pour accueillir toutes vos photos.</p>
+    </div>
+    <div class="gal-tabs">
+      <div class="gtab active" data-cat="all">Toutes</div>
+      <div class="gtab" data-cat="classes">Classes</div>
+      <div class="gtab" data-cat="nature">Nature & Sorties</div>
+      <div class="gtab" data-cat="activites">Activités</div>
+      <div class="gtab" data-cat="evenements">Événements</div>
+      <div class="gtab" data-cat="transport">Transport</div>
+    </div>
+    <div class="gal-grid" id="galGrid">
+      <div class="gal-item" data-cat="classes"><img class="lazy" src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=500&q=80&auto=format" alt="Classe connectée"><div class="gal-overlay"><span class="gal-label">ðŸ“š Salle connectée</span></div></div>
+      <div class="gal-item" data-cat="classes"><img class="lazy" src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=500&q=80&auto=format" alt="Maternelle"><div class="gal-overlay"><span class="gal-label">ðŸŒ± Maternelle</span></div></div>
+      <div class="gal-item" data-cat="nature"><img class="lazy" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=500&q=80&auto=format" alt="Parc Nakata"><div class="gal-overlay"><span class="gal-label">ðŸŒ³ Parc de Nakata</span></div></div>
+      <div class="gal-item" data-cat="activites"><img class="lazy" src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=500&q=80&auto=format" alt="Art"><div class="gal-overlay"><span class="gal-label">ðŸŽ¨ Arts plastiques</span></div></div>
+      <div class="gal-item" data-cat="activites"><img class="lazy" src="https://images.unsplash.com/photo-1551966775-a4ddc8df052b?w=500&q=80&auto=format" alt="Sport"><div class="gal-overlay"><span class="gal-label">âš½ Sport</span></div></div>
+      <div class="gal-item" data-cat="evenements"><img class="lazy" src="https://images.unsplash.com/photo-1492538368677-f6e0afe31dcc?w=500&q=80&auto=format" alt="Spectacle"><div class="gal-overlay"><span class="gal-label">ðŸŽ­ Spectacle</span></div></div>
+      <div class="gal-item" data-cat="evenements"><img class="lazy" src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=500&q=80&auto=format" alt="Cérémonie"><div class="gal-overlay"><span class="gal-label">ðŸ† Cérémonie</span></div></div>
+      <div class="gal-item" data-cat="transport"><img class="lazy" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80&auto=format" alt="Bus"><div class="gal-overlay"><span class="gal-label">ðŸšŒ Bus scolaire</span></div></div>
+      <div class="gal-item" data-cat="nature"><img class="lazy" src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=500&q=80&auto=format" alt="Sortie"><div class="gal-overlay"><span class="gal-label">ðŸŽ’ Sortie pédagogique</span></div></div>
+      <div class="gal-item" data-cat="classes"><img class="lazy" src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=500&q=80&auto=format" alt="Primaire"><div class="gal-overlay"><span class="gal-label">ðŸ“– Cours primaire</span></div></div>
+      <div class="gal-item" data-cat="activites"><img class="lazy" src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=500&q=80&auto=format" alt="Informatique"><div class="gal-overlay"><span class="gal-label">ðŸ’» Informatique</span></div></div>
+      <div class="gal-item" data-cat="transport"><img class="lazy" src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=500&q=80&auto=format" alt="Transport sécurisé"><div class="gal-overlay"><span class="gal-label">ðŸ›¡ï¸ Transport sécurisé</span></div></div>
+    </div>
+    <p class="gal-note mt-3"><i class="fas fa-info-circle me-1" style="color:var(--primary)"></i>Galerie prÃªte pour accueillir vos photos — remplacez simplement les images par les vôtres.</p>
+    <div class="text-center mt-3"><a href="#contact" class="theme-btn"><i class="fas fa-camera"></i> Vous avez des photos ? Contactez-nous</a></div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• INSTAGRAM â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="instagram-section section-padding">
+  <div class="container">
+    <div class="section-title text-center rv">
+      <span class="sub-title sub-bg-6"><i class="fab fa-instagram me-2"></i>Instagram</span>
+      <h2>Suivez-nous sur <span>Instagram</span></h2>
+      <p>Retrouvez la vie quotidienne de l'école sur notre compte @ecole.la.victoire</p>
+    </div>
+    <div class="insta-grid rv">
+      <div class="insta-item"><img class="lazy" src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=300&q=80&auto=format" alt="Instagram"><div class="insta-item-ov"><i class="fab fa-instagram"></i></div></div>
+      <div class="insta-item"><img class="lazy" src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=300&q=80&auto=format" alt="Instagram"><div class="insta-item-ov"><i class="fab fa-instagram"></i></div></div>
+      <div class="insta-item"><img class="lazy" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=300&q=80&auto=format" alt="Instagram"><div class="insta-item-ov"><i class="fab fa-instagram"></i></div></div>
+      <div class="insta-item"><img class="lazy" src="https://images.unsplash.com/photo-1492538368677-f6e0afe31dcc?w=300&q=80&auto=format" alt="Instagram"><div class="insta-item-ov"><i class="fab fa-instagram"></i></div></div>
+      <div class="insta-item"><img class="lazy" src="https://images.unsplash.com/photo-1551966775-a4ddc8df052b?w=300&q=80&auto=format" alt="Instagram"><div class="insta-item-ov"><i class="fab fa-instagram"></i></div></div>
+      <div class="insta-item"><img class="lazy" src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=300&q=80&auto=format" alt="Instagram"><div class="insta-item-ov"><i class="fab fa-instagram"></i></div></div>
+    </div>
+    <div class="insta-cta"><a href="https://www.instagram.com/ecole.la.victoire" target="_blank" class="insta-btn"><i class="fab fa-instagram"></i> @ecole.la.victoire</a></div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• INSCRIPTIONS â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="enroll-section section-padding" id="inscriptions">
+  <div class="enroll-blob" style="width:360px;height:360px;background:#fff;top:-80px;right:-80px"></div>
+  <div class="enroll-blob" style="width:260px;height:260px;background:var(--primary);bottom:40px;left:-60px"></div>
+  <div class="container" style="position:relative;z-index:1">
+    <div class="section-title text-center rv">
+      <span class="sub-title sub-bg-white"><i class="fas fa-pen me-2"></i>Rejoindre La Victoire</span>
+      <h2 class="text-white">Inscriptions <span>en ligne</span></h2>
+      <p class="text-white-50">Simple · Rapide · Sans engagement · Réponse sous 24h</p>
+    </div>
+    <div class="row g-5 mt-2">
+      <div class="col-lg-5 rv-l">
+        <div class="enroll-info">
+          <h3>Les étapes d'admission</h3>
+          <p>Un processus transparent et accompagné, du premier contact à l'intégration de votre enfant.</p>
+          <div class="esteps">
+            <div class="estep"><div class="estep-num">1</div><div class="estep-body"><h4>Pré-inscription en ligne</h4><p>Remplissez le formulaire. Réponse sous 24h ouvrables.</p></div></div>
+            <div class="estep"><div class="estep-num">2</div><div class="estep-body"><h4>Visite de l'école</h4><p>Découvrez les locaux et rencontrez l'équipe.</p></div></div>
+            <div class="estep"><div class="estep-num">3</div><div class="estep-body"><h4>Entretien d'orientation</h4><p>Pour placer votre enfant dans le niveau adapté.</p></div></div>
+            <div class="estep"><div class="estep-num">4</div><div class="estep-body"><h4>Constitution du dossier</h4><p>Documents listés ci-dessous.</p></div></div>
+            <div class="estep"><div class="estep-num">5</div><div class="estep-body"><h4>Bienvenue à La Victoire ! ðŸŽ‰</h4><p>Confirmation officielle et intégration.</p></div></div>
+          </div>
+          <div class="docs-box">
+            <h4><i class="fas fa-clipboard-list me-2" style="color:var(--primary)"></i>Documents à prévoir</h4>
+            <ul>
+              <li><i class="fas fa-chevron-right"></i>Livret de famille (copie)</li>
+              <li><i class="fas fa-chevron-right"></i>4 photos d'identité récentes</li>
+              <li><i class="fas fa-chevron-right"></i>Carnet de santé & vaccinations</li>
+              <li><i class="fas fa-chevron-right"></i>Bulletins antérieurs (primaire)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7 rv-r">
+        <div class="form-box">
+          <h3><i class="fas fa-pen-to-square me-2" style="color:var(--primary)"></i>Pré-inscription en ligne</h3>
+          <span class="fsub">Lundi–Vendredi · Réponse garantie sous 24h · Sans engagement</span>
+          <div class="fstep-bar" id="fsb"><div class="fstep-track" id="fst"></div>
+            <div class="fstep-it"><div class="fstep-c active" id="sc1">1</div><div class="fstep-l active" id="sl1">Parent</div></div>
+            <div class="fstep-it"><div class="fstep-c" id="sc2">2</div><div class="fstep-l" id="sl2">Enfant</div></div>
+            <div class="fstep-it"><div class="fstep-c" id="sc3">3</div><div class="fstep-l" id="sl3">Message</div></div>
+          </div>
+          <div class="fpanel active" id="fp1">
+            <div class="mb-form-row mb-3"><input class="inpt" type="text" id="fPr" placeholder="Votre prénom"><input class="inpt" type="text" id="fNo" placeholder="Votre nom"></div>
+            <div class="mb-3"><input class="inpt w-100" type="tel" id="fTe" placeholder="ðŸ“± Téléphone / WhatsApp"></div>
+            <div class="mb-3"><input class="inpt w-100" type="email" id="fEm" placeholder="ðŸ“§ Email (optionnel)"></div>
+            <div class="fnav"><button class="btn-next" onclick="nS(2)">Suivant : votre enfant <i class="fas fa-arrow-right ms-1"></i></button></div>
+          </div>
+          <div class="fpanel" id="fp2">
+            <div class="mb-3"><input class="inpt w-100" type="text" id="fCh" placeholder="Prénom de l'enfant"></div>
+            <div class="mb-form-row mb-3">
+              <input class="inpt" type="number" id="fAg" placeholder="Ã‚ge" min="0" max="12">
+              <select class="inpt" id="fCy"><option value="">Cycle souhaité...</option><option>Crèche (0–3 ans)</option><option>Maternelle (3–6 ans)</option><option>Primaire (6–12 ans)</option></select>
+            </div>
+            <div class="mb-3"><select class="inpt w-100"><option>Année scolaire 2025–2026</option><option>Année scolaire 2026–2027</option></select></div>
+            <div class="fnav"><button class="btn-back" onclick="nS(1)"><i class="fas fa-arrow-left me-1"></i> Retour</button><button class="btn-next" onclick="nS(3)">Suivant <i class="fas fa-arrow-right ms-1"></i></button></div>
+          </div>
+          <div class="fpanel" id="fp3">
+            <div class="mb-3"><textarea class="inpt w-100" id="fMs" placeholder="Message, questions, disponibilités (optionnel)..."></textarea></div>
+            <div class="mb-3"><select class="inpt w-100"><option value="">Comment nous avez-vous connus ?</option><option>Bouche à oreille</option><option>Facebook / Instagram</option><option>Google</option><option>Devant l'école</option><option>Autre</option></select></div>
+            <div class="recap-box mb-3"><p id="fRe" style="color:rgba(255,255,255,.6)">Complétez les étapes précédentes</p></div>
+            <div class="fnav"><button class="btn-back" onclick="nS(2)"><i class="fas fa-arrow-left me-1"></i></button><button class="btn-next" onclick="submitF()"><i class="fas fa-paper-plane me-1"></i> Envoyer ma demande</button></div>
+          </div>
+          <div class="form-success" id="fSu">
+            <div class="scheck"><i class="fas fa-check"></i></div>
+            <h3>Demande envoyée !</h3>
+            <p>Merci pour votre confiance. Notre équipe vous contactera dans les 24h.</p>
+            <p style="color:var(--primary);font-weight:800"><i class="fas fa-phone me-1"></i>06 38 91 53 02</p>
+          </div>
+          <p class="text-center mt-3" style="font-size:12.5px;color:rgba(255,255,255,.3)" id="fnote"><i class="fas fa-lock me-1"></i> Données confidentielles · Jamais partagées</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• CONTACT â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="contact-section section-padding" id="contact">
+  <div class="container">
+    <div class="section-title text-center rv">
+      <span class="sub-title sub-bg-4"><i class="fas fa-location-dot me-2"></i>Nous trouver</span>
+      <h2>Contact <span>& Accès</span></h2>
+      <p>Notre équipe est à votre disposition du lundi au vendredi.</p>
+    </div>
+    <div class="row g-4 mt-2">
+      <div class="col-md-3 col-sm-6 rv" style="transition-delay:.04s"><div class="con-info-card h-100"><div class="cic-ico cico1"><i class="fas fa-location-dot"></i></div><div class="cic-body"><strong>Adresse</strong><span>Rue Yassima, en face de la Pharmacie Bakkali</span><span>Tétouan 93000, Maroc</span></div></div></div>
+      <div class="col-md-3 col-sm-6 rv" style="transition-delay:.08s"><div class="con-info-card h-100"><div class="cic-ico cico2"><i class="fas fa-phone"></i></div><div class="cic-body"><strong>Téléphone</strong><a href="tel:0638915302">06 38 91 53 02</a><span>Lun.–Ven. 7h30–17h00</span></div></div></div>
+      <div class="col-md-3 col-sm-6 rv" style="transition-delay:.12s"><div class="con-info-card h-100"><div class="cic-ico cico3"><i class="fas fa-envelope"></i></div><div class="cic-body"><strong>Email</strong><a href="mailto:contact@groupelavictoire.com">contact@groupelavictoire.com</a><span>Réponse sous 24h</span></div></div></div>
+      <div class="col-md-3 col-sm-6 rv" style="transition-delay:.16s"><div class="con-info-card h-100"><div class="cic-ico cico4"><i class="fas fa-globe"></i></div><div class="cic-body"><strong>Réseaux sociaux</strong><a href="http://www.groupelavictoire.com" target="_blank">groupelavictoire.com â†—</a><div class="soc-btns mt-2"><a href="https://www.facebook.com/EcoleLaVictoireEnseignementPrive" target="_blank" class="soc-btn"><i class="fab fa-facebook" style="color:#1877F2"></i>Facebook</a><a href="https://www.instagram.com/ecole.la.victoire" target="_blank" class="soc-btn"><i class="fab fa-instagram" style="color:#E1306C"></i>Instagram</a></div></div></div></div>
+    </div>
+    <div class="row g-4 mt-3">
+      <div class="col-lg-8 rv-l">
+        <div class="map-wrap"><iframe src="https://maps.google.com/maps?q=Rue%20Yassima%20Pharmacie%20Bakkali%20Tetouan%2093000%20Maroc&t=&z=15&ie=UTF8&iwloc=&output=embed" allowfullscreen loading="lazy" title="Localisation École La Victoire"></iframe></div>
+      </div>
+      <div class="col-lg-4 rv-r">
+        <div class="hours-box h-100">
+          <h4><i class="far fa-clock me-2" style="color:var(--primary)"></i>Horaires d'ouverture</h4>
+          <div class="hours-row"><span>Lundi – Vendredi</span><span class="hr-open">7h30 – 17h00</span></div>
+          <div class="hours-row"><span>Samedi</span><span class="hr-closed">Fermé</span></div>
+          <div class="hours-row"><span>Dimanche</span><span class="hr-closed">Fermé</span></div>
+          <div class="mt-4 p-3 rounded-3" style="background:var(--primary-light)">
+            <p class="mb-2 fw-bold" style="color:var(--primary-dark);font-size:14px"><i class="fas fa-map-marker-alt me-1"></i>Rue Yassima</p>
+            <p class="mb-0" style="font-size:13px;color:var(--primary-dark)">En face de la Pharmacie Bakkali<br>Tétouan 93000, Maroc</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• NEWSLETTER / CTA â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="newsletter-section">
+  <div class="nls-inner">
+    <div class="container">
+      <h2>PrÃªt à offrir le meilleur <span>à votre enfant ?</span></h2>
+      <p>Inscriptions ouvertes pour 2025–2026. Rejoignez la famille La Victoire.</p>
+      <div class="nl-form">
+        <input class="nl-input" type="email" placeholder="Entrez votre email...">
+        <button onclick="subNl(this)">S'abonner</button>
+      </div>
+      <div class="cta-btns-wrap">
+        <a href="#inscriptions" class="btn-white"><i class="fas fa-pen"></i> Inscrire mon enfant</a>
+        <a href="tel:0638915302" class="btn-outline-white"><i class="fas fa-phone"></i> 06 38 91 53 02</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• FOOTER â•â•â•â•â•â•â•â•â•â•â• -->
+<footer>
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-xl-4 col-lg-4">
+        <div class="footer-logo">
+          <img src="images/logo-lavictoire.jpg" alt="Logo La Victoire">
+        </div>
+        <p class="footer-about">École privée d'excellence — Crèche, Maternelle et Primaire. Trilinguisme, numérique, bienveillance à Tétouan, Maroc.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/EcoleLaVictoireEnseignementPrive" target="_blank" class="fsoc-btn"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/ecole.la.victoire" target="_blank" class="fsoc-btn"><i class="fab fa-instagram"></i></a>
+          <a href="http://www.groupelavictoire.com" target="_blank" class="fsoc-btn"><i class="fas fa-globe"></i></a>
+        </div>
+      </div>
+      <div class="col-xl-2 col-lg-2 col-sm-6">
+        <div class="footer-widget">
+          <h4>L'École</h4>
+          <ul class="footer-links">
+            <li><a href="#about">Notre philosophie</a></li>
+            <li><a href="#securite">Sécurité & Hygiène</a></li>
+            <li><a href="#restau">Restauration</a></li>
+            <li><a href="#galerie">Galerie photos</a></li>
+            <li><a href="#temoignages">Témoignages</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-xl-2 col-lg-2 col-sm-6">
+        <div class="footer-widget">
+          <h4>Programmes</h4>
+          <ul class="footer-links">
+            <li><a href="#cycles">Crèche (0–3 ans)</a></li>
+            <li><a href="#cycles">Maternelle (3–6 ans)</a></li>
+            <li><a href="#cycles">Primaire (6–12 ans)</a></li>
+            <li><a href="#activities">Vie scolaire</a></li>
+            <li><a href="#transport">Transport</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-xl-4 col-lg-4">
+        <div class="footer-widget">
+          <h4>Nous contacter</h4>
+          <div class="footer-contact-item"><i class="fas fa-location-dot"></i><div><strong>Adresse</strong><span>Rue Yassima, face Pharmacie Bakkali<br>Tétouan 93000, Maroc</span></div></div>
+          <div class="footer-contact-item"><i class="fas fa-phone"></i><div><strong>Téléphone</strong><a href="tel:0638915302">06 38 91 53 02</a></div></div>
+          <div class="footer-contact-item"><i class="fas fa-envelope"></i><div><strong>Email</strong><a href="mailto:contact@groupelavictoire.com">contact@groupelavictoire.com</a></div></div>
+          <div class="footer-contact-item"><i class="fas fa-globe"></i><div><strong>Site web</strong><a href="http://www.groupelavictoire.com" target="_blank">www.groupelavictoire.com</a></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Â© 2025 École La Victoire · Rue Yassima, Pharmacie Bakkali · Tétouan 93000, Maroc · Tous droits réservés</p>
+      <span>Site réalisé par <a href="https://fasopost.com" target="_blank">Fasopost Digital</a> · <a href="tel:+212777346787">+212 777 346 787</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+  <script src="js/school-core.js"></script>
+</body>
+</html>
+
+
+
